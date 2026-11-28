@@ -81,6 +81,46 @@ export const gitaVerses: GitaVerse[] = [
     commentary: 'This verse concludes the enumeration of divine manifestations by stating that any exceptional manifestation of power, beauty, or glory is merely a tiny fraction of the Divine\'s infinite splendor.'
   },
   {
+    chapter: 12,
+    verse: 13,
+    sanskrit: 'अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च। निर्ममो निरहङ्कारः समदुःखसुखः क्षमी॥',
+    transliteration: 'adveṣhṭā sarva-bhūtānāṁ maitraḥ karuṇa eva cha, nirmamo nirahankāraḥ sama-duḥkha-sukhaḥ kṣhamī',
+    translation: 'One who is free from envy and is a kind friend to all living beings, who does not consider themselves a proprietor, who is free from false ego, equal in both happiness and distress, tolerant,',
+    commentary: 'Krishna begins describing the qualities of a devotee who is very dear to Him. These qualities — compassion for all, friendliness without envy, freedom from possessiveness and false ego, equanimity in joy and sorrow, and forgiveness — form the foundation of healthy, selfless relationships.'
+  },
+  {
+    chapter: 12,
+    verse: 14,
+    sanskrit: 'सन्तुष्टः सततं योगी यतात्मा दृढनिश्चयः। मय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः॥',
+    transliteration: 'santuṣhṭaḥ satataṁ yogī yatātmā dṛiḍha-niśhchayaḥ, mayyarpita-mano-buddhir yo mad-bhaktaḥ sa me priyaḥ',
+    translation: 'One who is always satisfied, self-controlled, of firm determination, with mind and intelligence dedicated to Me — such a devotee of Mine is very dear to Me.',
+    commentary: 'Continuing the description of a dear devotee, Krishna highlights contentment, self-mastery, and unwavering determination. When the mind and intelligence are offered to the Divine, one relates to others from a place of inner fullness rather than need.'
+  },
+  {
+    chapter: 16,
+    verse: 1,
+    sanskrit: 'अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः। दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम्॥',
+    transliteration: 'abhayaṁ sattva-saṁśhuddhir jñāna-yoga-vyavasthitiḥ, dānaṁ damaśh cha yajñaśh cha svādhyāyas tapa ārjavam',
+    translation: 'Fearlessness, purity of heart, steadiness in knowledge and yoga, charity, self-control, performance of sacrifice, study of the scriptures, austerity, and simplicity,',
+    commentary: 'Krishna begins describing the divine qualities that lead to liberation. Among them are fearlessness, purity of heart, self-control, and simplicity — qualities that create trust and honesty in relationships, free from manipulation and hidden agendas.'
+  },
+  {
+    chapter: 16,
+    verse: 2,
+    sanskrit: 'अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम्। दया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम्॥',
+    transliteration: 'ahiṁsā satyam akrodhas tyāgaḥ śhāntir apaiśhunam, dayā bhūteṣhv aloluptvaṁ mārdavaṁ hrīr achāpalam',
+    translation: 'Non-violence, truthfulness, freedom from anger, renunciation, peacefulness, aversion to fault-finding, compassion toward all beings, freedom from greed, gentleness, modesty, and lack of restlessness,',
+    commentary: 'Krishna continues listing divine qualities. Non-violence, truthfulness, freedom from anger, compassion for all beings, gentleness, and avoidance of fault-finding are directly applicable to how we treat those closest to us — speaking honestly without cruelty, caring without possessiveness, and forgiving without enabling harm.'
+  },
+  {
+    chapter: 17,
+    verse: 15,
+    sanskrit: 'अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्। स्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते॥',
+    transliteration: 'anudvegakaraṁ vākyaṁ satyaṁ priya-hitaṁ cha yat, svādhyāyābhyasanaṁ chaiva vāṅmayaṁ tapa uchyate',
+    translation: 'Speech that does not cause distress, that is truthful, pleasing, and beneficial, and the regular recitation of the Vedic scriptures — this is called the austerity of speech.',
+    commentary: 'Krishna defines the austerity of speech as words that are true, kind, helpful, and do not cause distress. This verse offers a direct standard for communication in relationships: honesty must be tempered with compassion, and truth must serve the other person, not merely the speaker.'
+  },
+  {
     chapter: 18,
     verse: 78,
     sanskrit: 'यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः। तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥',

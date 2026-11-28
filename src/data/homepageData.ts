@@ -30,7 +30,7 @@ export const lifeTopics: LifeTopic[] = [
   { id: 'overthinking', name: 'Overthinking', description: 'Quiet the restless mind', icon: Brain, link: '/wisdom/overthinking' },
   { id: 'anger', name: 'Anger', description: 'Transform heat into clarity', icon: Flame, link: '/wisdom/anger' },
   { id: 'fear', name: 'Fear', description: 'Meet what scares you with courage', icon: ShieldAlert, link: '/wisdom/fear' },
-  { id: 'relationships', name: 'Relationships', description: 'Navigate connection and conflict', icon: Users, link: '/mindfulness' },
+  { id: 'relationships', name: 'Relationships', description: 'Navigate connection and conflict', icon: Users, link: '/wisdom/relationships' },
   { id: 'failure', name: 'Failure', description: 'Rise with wisdom, not regret', icon: TrendingDown, link: '/mindfulness' },
   { id: 'purpose', name: 'Purpose', description: 'Discover what you are here for', icon: Compass, link: '/mindfulness' },
   { id: 'loneliness', name: 'Loneliness', description: 'Find companionship within', icon: Moon, link: '/mindfulness' },

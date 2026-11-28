@@ -352,6 +352,112 @@ export const wisdomTopics: Record<string, WisdomTopic> = {
       },
     ],
   },
+  relationships: {
+    slug: 'relationships',
+    title: 'Relationships',
+    eyebrow: 'Wisdom for Relationships',
+    headline: 'When connection becomes a place of struggle',
+    introduction:
+      'This journey explores Bhagavad Gita teachings on compassion, humility, selfless action, forgiveness, and equanimity in how we relate to others. It is not a substitute for professional counsel in difficult or unsafe situations. It is an invitation to sit with timeless wisdom and let it speak to your experience.',
+    durationLabel: 'About 10 minutes',
+    understanding: {
+      heading: 'Why do the people closest to us become the hardest to reach?',
+      paragraphs: [
+        'Relationships, in every form, begin with the hope of connection. A romantic partner, a parent, a child, a close friend, even a colleague at work. We bring to each one a quiet set of expectations about how the other person should act, how they should respond, how they should make us feel. And when those expectations are not met, disappointment arrives, not because the other person has necessarily done something wrong, but because the picture we held has not matched what is in front of us.',
+        'Disagreements are rarely about the surface issue. Beneath the argument about what was said or not said, done or not done, there is usually something deeper: the need to be right, the need to be understood first, the need to feel valued. The ego quietly turns a conversation into a contest, and the moment it does, understanding becomes impossible. Both people walk away more certain of their own position, and further from each other.',
+        'Attachment adds another layer of difficulty. When we care deeply, it is natural to hold on tightly. But tightness can become possessiveness, the belief that love means control, that caring means the other person must behave as we wish. The tighter we hold, the more the relationship strains, and the more we confuse the fear of losing someone with love itself.',
+        'And then there is forgiveness, perhaps the hardest of all. When someone has hurt us, the mind insists that holding the grievance protects us, that letting go means what happened was acceptable. But carrying resentment does not punish the other person; it keeps us bound to the wound, long after the moment has passed.',
+        'None of this means we should tolerate harm or abandon healthy boundaries. The challenge is more subtle: to love without controlling, to care without possessiveness, to forgive without excusing what should not be excused, and to communicate with honesty that serves the other person, not merely ourselves.',
+      ],
+      transition:
+        'The Gita does not offer simple formulas for relationships. It offers something deeper: a way of understanding our own heart, so that we can relate to others from steadiness rather than need.',
+    },
+    scriptureTeachings: [
+      {
+        verseRef: { chapter: 12, verse: 13 },
+        whyItMatters:
+          'Krishna describes the qualities of a devotee who is very dear to Him: free from envy, a kind friend to all, compassionate, free from possessiveness and false ego, equal in happiness and distress, and forgiving. These are not abstract virtues. They are the ground on which healthy relationships stand. Envy, possessiveness, and ego are exactly what corrode connection. Compassion and forgiveness are what restore it.',
+        applyItToday:
+          'Think of one relationship where envy or the need to be right has created distance. Ask yourself: can I approach this person as a friend, without needing to prove myself? Can I let go, for this moment, of the need to be the one who is correct?',
+      },
+      {
+        verseRef: { chapter: 2, verse: 47 },
+        whyItMatters:
+          'In relationships, we often act with a hidden demand: I will do this for you, but you must respond in a particular way. This verse draws the line clearly. The action, the care, the effort, that is yours to offer. The other person\u2019s response is not. When we give without demanding a return, love becomes free rather than transactional.',
+        applyItToday:
+          'Identify one thing you have been giving in a relationship with a quiet expectation of return. Can you offer it today without that demand? Give it as yours to give, and let the other person\u2019s response remain their own.',
+      },
+      {
+        verseRef: { chapter: 16, verse: 2 },
+        whyItMatters:
+          'Among the divine qualities Krishna lists are non-violence, truthfulness, freedom from anger, compassion for all beings, gentleness, and aversion to fault-finding. Each of these speaks directly to how we treat the people closest to us. Truthfulness without gentleness becomes cruelty. Compassion without boundaries becomes enabling. The verse holds both together.',
+        applyItToday:
+          'Reflect on how you speak to someone close to you. Are your words truthful and also gentle? Do you find yourself fault-finding more than appreciating? Choose one interaction today to practice honesty that serves the other person, not merely your own frustration.',
+      },
+      {
+        verseRef: { chapter: 17, verse: 15 },
+        whyItMatters:
+          'Krishna defines the austerity of speech as words that are truthful, pleasing, beneficial, and do not cause distress. This is a high standard for communication: not silence, not flattery, but honesty tempered by care. It asks us to consider whether what we are about to say is true, whether it is kind, and whether it will help.',
+        applyItToday:
+          'Before your next difficult conversation, pause and ask three questions: Is it true? Is it kind? Is it helpful? If any answer is no, wait. When all three are yes, speak. This is not about suppressing honesty. It is about letting honesty serve the relationship rather than the moment\u2019s emotion.',
+      },
+    ],
+    reflections: [
+      {
+        id: 'r1',
+        question: 'Am I trying to understand the other person, or simply prove that I am right?',
+      },
+      {
+        id: 'r2',
+        question: 'Which expectations are causing disappointment in my relationships?',
+      },
+      {
+        id: 'r3',
+        question: 'How can I communicate with greater kindness and honesty?',
+      },
+      {
+        id: 'r4',
+        question: 'What can I give without demanding something in return?',
+      },
+    ],
+    practice: {
+      heading: 'Respond with understanding',
+      intro:
+        'A short practice to pause after a disagreement, recognize your own emotions and expectations, consider the other person\u2019s perspective, and choose one kind, honest, and constructive response. This is not a demand to tolerate harm or remain in an unsafe situation. It is one small way to practice meeting difficulty with steadiness.',
+      steps: [
+        { number: 1, text: 'Sit comfortably and become still. Let the breath settle.' },
+        { number: 2, text: 'Bring to mind a recent disagreement. Notice the emotions it stirs, without judging them.' },
+        { number: 3, text: 'Ask: what expectation of mine was not met in this moment?' },
+        { number: 4, text: 'Consider the other person\u2019s perspective. What might they have been feeling or needing?' },
+        { number: 5, text: 'Choose one response that is honest, kind, and constructive, something you can actually offer.' },
+        { number: 6, text: 'Finish with one quiet intention: Let me meet this person with understanding, not ego.' },
+      ],
+      intention: 'Let me meet this person with understanding, not ego.',
+      durationSeconds: 120,
+    },
+    relatedContent: [
+      {
+        label: 'Read the related Bhagavad Gita verses',
+        description: 'Browse all available verses with Sanskrit, translation, and commentary.',
+        link: '/mindfulness',
+      },
+      {
+        label: 'Explore the Meditation page',
+        description: 'Guided meditation sessions to steady the mind and heart.',
+        link: '/meditation',
+      },
+      {
+        label: 'Visit Step In',
+        description: 'Turn wisdom into daily spiritual practice and reflection.',
+        link: '/stepin',
+      },
+      {
+        label: 'Back to all LifeManual journeys',
+        description: 'Return to the homepage and explore other life situations.',
+        link: '/#what-are-you-facing',
+      },
+    ],
+  },
   fear: {
     slug: 'fear',
     title: 'Fear',
