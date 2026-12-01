@@ -121,6 +121,30 @@ export const gitaVerses: GitaVerse[] = [
     commentary: 'Krishna defines the austerity of speech as words that are true, kind, helpful, and do not cause distress. This verse offers a direct standard for communication in relationships: honesty must be tempered with compassion, and truth must serve the other person, not merely the speaker.'
   },
   {
+    chapter: 2,
+    verse: 48,
+    sanskrit: 'योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय। सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥',
+    transliteration: 'yoga-sthaḥ kuru karmāṇi saṅgaṁ tyaktvā dhanañjaya, siddhy-asiddhyoḥ samo bhūtvā samatvaṁ yoga uchyate',
+    translation: 'Perform your prescribed duty, O conqueror of wealth, being steadfast in yoga, abandoning attachment, and remaining equal in success and failure. Such evenness of mind is called yoga.',
+    commentary: 'Krishna defines yoga itself as equanimity: acting with full dedication while remaining undisturbed by success or failure. This verse teaches that inner balance, not the outcome of our efforts, is the true measure of spiritual steadiness.'
+  },
+  {
+    chapter: 6,
+    verse: 40,
+    sanskrit: 'पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते। न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति॥',
+    transliteration: 'pārtha naiveha nāmutra vinaśhas tasya vidyate, na hi kalyāṇa-kṛit kaśhchid durgatiṁ tāta gachchhati',
+    translation: 'O son of Pritha, one who undertakes auspicious activity meets with neither destruction nor ruin in this world or the next. My dear one, one who does good is never overcome by misfortune.',
+    commentary: 'Krishna reassures Arjuna that sincere spiritual endeavour is never lost or wasted. Even an incomplete effort bears lasting fruit, and one who strives toward the good is never vanquished. This verse offers profound comfort to those whose sincere efforts have not yet brought visible success.'
+  },
+  {
+    chapter: 18,
+    verse: 26,
+    sanskrit: 'मुक्तसङ्गोऽनहंवादी धृत्युत्साहसमन्वितः। सिद्ध्यसिद्ध्योर्निर्विकारः कर्ता सात्त्विक उच्यते॥',
+    transliteration: 'mukta-saṅgo \u2019nahaṁ-vādī dhṛity-utsāha-samanvitaḥ, siddhy-asiddhyor nirvikāraḥ kartā sāttvika uchyate',
+    translation: 'The worker who is free from attachment, who is not egoistic, who is endowed with firmness and enthusiasm, and who is unchanged in success and failure, is said to be situated in the mode of goodness.',
+    commentary: 'Krishna describes sattvic action: work performed with determination and enthusiasm, free from attachment and ego, and undisturbed by success or failure. This verse teaches that true steadfastness is not the absence of setbacks but the refusal to let them define or defeat us.'
+  },
+  {
     chapter: 18,
     verse: 78,
     sanskrit: 'यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः। तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥',

@@ -352,6 +352,116 @@ export const wisdomTopics: Record<string, WisdomTopic> = {
       },
     ],
   },
+  failure: {
+    slug: 'failure',
+    title: 'Failure',
+    eyebrow: 'Wisdom for Failure',
+    headline: 'When effort does not lead to the result you hoped for',
+    introduction:
+      'This journey explores Bhagavad Gita teachings on duty and effort, attachment to results, equanimity in success and failure, perseverance, and the eternal nature of the self. It is not a substitute for professional support in times of crisis. It is an invitation to sit with timeless wisdom and let it speak to your experience.',
+    durationLabel: 'About 10 minutes',
+    understanding: {
+      heading: 'What does failure actually take from us, and what does it not?',
+      paragraphs: [
+        'Failure rarely arrives alone. A career that stalls, a business that does not survive, an exam that goes the wrong way, a relationship that ends, a goal pursued for years that slips out of reach. Alongside each of these comes a quieter weight: the disappointment of effort that produced nothing visible, the question of what it all meant if the result never came.',
+        'Comparison deepens the wound. Seeing others succeed where we have struggled can make a setback feel like a verdict rather than an event. The mind quietly constructs a story: they are further along, they are more capable, life is passing me by. The more we measure our progress against someone else\u2019s, the harder it becomes to see our own path clearly.',
+        'Perhaps the heaviest part is what failure seems to say about us. When an outcome goes badly, it is easy to conclude that we are the outcome \u2014 that the unsuccessful project, the rejected application, the unfinished pursuit is a measure of who we are. Self-worth gets quietly tied to achievement, and every new attempt carries the terror of confirming the story.',
+        'That fear has a cost of its own. The fear of failing again can make trying again feel dangerous, so we shrink our ambitions, postpone decisions, or stop attempting altogether, mistaking the avoidance of disappointment for safety.',
+        'But here is what the Gita asks us to see: an outcome, however painful, is an event in time. It is not the self. Your worth was not created by your achievements, and it is not removed by their absence. What remains yours, in success or failure, is the effort you make, the sincerity with which you act, and the steadiness with which you continue.',
+      ],
+      transition:
+        'The Gita does not deny the pain of an unsuccessful outcome. It redirects our attention from what happened to how we act \u2014 and to what in us remains untouched by either.',
+    },
+    scriptureTeachings: [
+      {
+        verseRef: { chapter: 2, verse: 47 },
+        whyItMatters:
+          'This is the Gita\u2019s central teaching on effort and outcome. Krishna tells Arjuna that he has a right to his action, but not to the fruits of action. Failure often feels unbearable because we treat the result as the point of everything we did. This verse separates the two: the effort was genuinely yours; the outcome was shaped by countless factors beyond your control. Detachment from results is not the abandonment of ambition, responsibility, or planning. It is the recognition that the result was never the whole measure of the work.',
+        applyItToday:
+          'Take one setback you are carrying. Write down two columns: the effort you genuinely made, and the factors beyond your control that shaped the result. Look at the first column and ask: is this effort wasted, or is it part of who I am becoming?',
+      },
+      {
+        verseRef: { chapter: 2, verse: 48 },
+        whyItMatters:
+          'Krishna names equanimity itself as yoga: remaining balanced in success and failure while acting with full dedication. This is not indifference. It is the capacity to act wholeheartedly and then receive whatever comes without being shattered by it. The mind that is equal in both is not smaller; it is freer to act again.',
+        applyItToday:
+          'Recall one moment of recent success and one of failure. Notice how differently your sense of worth shifts between them. Then consider: what would it feel like to act with the same care in the next attempt, regardless of which of the two arrives?',
+      },
+      {
+        verseRef: { chapter: 6, verse: 40 },
+        whyItMatters:
+          'Krishna reassures Arjuna directly: one who does good is never overcome by misfortune, neither here nor hereafter. Sincere spiritual endeavor is never wasted, even when its visible results have not yet appeared. This verse speaks directly to the person whose honest effort has not yet borne fruit \u2014 the endeavor itself has spiritual value, independent of the outcome.',
+        applyItToday:
+          'If your sincere effort has not produced the result you hoped for, let this verse settle quietly in the mind. The attempt was not meaningless. Nothing offered with sincerity is lost. You may not see its fruit today, but the endeavor itself has already changed you.',
+      },
+      {
+        verseRef: { chapter: 18, verse: 26 },
+        whyItMatters:
+          'Krishna describes action in the mode of goodness: performed with determination and enthusiasm, free from attachment and ego, and unperturbed by success or failure. Notice that this person still acts \u2014 with energy, with resolve, with full commitment. What has changed is not the effort but the relationship to the result. Setbacks do not define or defeat the one who acts in this spirit.',
+        applyItToday:
+          'Choose one responsibility you are continuing after a setback. Do it with full determination and enthusiasm, as well as you can \u2014 and consciously set down the demand that it must succeed this time in order to have been worth doing.',
+      },
+    ],
+    reflections: [
+      {
+        id: 'r1',
+        question: 'Am I defining my worth by a particular outcome?',
+      },
+      {
+        id: 'r2',
+        question: 'What was within my control, and what was beyond it?',
+      },
+      {
+        id: 'r3',
+        question: 'What can I learn from this experience without constantly blaming myself?',
+      },
+      {
+        id: 'r4',
+        question: 'How can I continue my responsibilities with sincerity and determination?',
+      },
+      {
+        id: 'r5',
+        question: 'How might my perspective change if I offered my efforts to Krishna rather than seeking validation through results?',
+      },
+    ],
+    practice: {
+      heading: 'Focus on the effort, release the outcome',
+      intro:
+        'A short guided reflection to meet a setback with steadiness. There is nothing to fix here, and nothing to force. It is a simple practice, accessible even if you have never reflected this way before.',
+      steps: [
+        { number: 1, text: 'Sit comfortably and become still. Identify a recent setback that is still with you.' },
+        { number: 2, text: 'Acknowledge the disappointment honestly. Do not suppress it or rush past it.' },
+        { number: 3, text: 'Separate what was genuinely your effort from the circumstances beyond your control.' },
+        { number: 4, text: 'Identify one lesson from the experience, without blaming yourself for what happened.' },
+        { number: 5, text: 'Choose one constructive action you can take today, however small.' },
+        { number: 6, text: 'Reflect on offering that action and its results to Krishna. Finish with one quiet intention: Let me act with sincerity and release the rest.' },
+      ],
+      intention: 'Let me act with sincerity and release the rest.',
+      durationSeconds: 120,
+    },
+    relatedContent: [
+      {
+        label: 'Read the related Bhagavad Gita verses',
+        description: 'Browse all available verses with Sanskrit, translation, and commentary.',
+        link: '/mindfulness',
+      },
+      {
+        label: 'Explore the Meditation page',
+        description: 'Guided meditation sessions to steady the mind through practice.',
+        link: '/meditation',
+      },
+      {
+        label: 'Visit Step In',
+        description: 'Turn wisdom into daily spiritual practice and reflection.',
+        link: '/stepin',
+      },
+      {
+        label: 'Back to all LifeManual journeys',
+        description: 'Return to the homepage and explore other life situations.',
+        link: '/#what-are-you-facing',
+      },
+    ],
+  },
   relationships: {
     slug: 'relationships',
     title: 'Relationships',
