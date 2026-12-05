@@ -41,6 +41,38 @@ export const gitaVerses: GitaVerse[] = [
     commentary: 'This verse reveals the divine promise of complete care for devotees who worship with single-minded devotion. Krishna assures that He personally takes care of all their needs, both material and spiritual.'
   },
   {
+    chapter: 2,
+    verse: 13,
+    sanskrit: 'देहिनोऽस्मिन्यथाऽऽयं कौमारं यौवनं जरा। तथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति॥',
+    transliteration: 'dehino \u2019smin yathā dehe kaumāraṁ yauvanaṁ jarā, tathā dehāntara-prāptir dhīras tatra na muhyati',
+    translation: 'As the embodied soul continuously passes, in this body, from boyhood to youth to old age, the soul similarly passes into another body at death. A sober person is not bewildered by such a change.',
+    commentary: 'Krishna begins teaching Arjuna about the soul by pointing to something everyone can observe: the body changes throughout life, yet the person within remains the same. This verse introduces the distinction between the temporary body and the eternal self, the foundation for understanding our deeper identity beyond roles, achievements, and appearances.'
+  },
+  {
+    chapter: 2,
+    verse: 20,
+    sanskrit: 'न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः। अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमानेऽपि॥',
+    transliteration: 'na jāyate mriyate vā kadāchin nāyaṁ bhūtvā bhavitā vā na bhūyaḥ, ajo nityaḥ śhāśhvato \u2019yaṁ purāṇo na hanyate hanyamāne \u2019pi',
+    translation: 'For the soul there is neither birth nor death at any time. The soul has not come into being, does not come into being, and will not come into being. The soul is unborn, eternal, ever-existing and primeval. The soul is not slain when the body is slain.',
+    commentary: 'One of the most significant verses of the Gita, revealing the eternal nature of the soul. The self is not a product of matter; it is unborn, everlasting, and cannot be destroyed. Understanding this changes how we see ourselves and others: we are spiritual beings, deeper than any body, role, or circumstance.'
+  },
+  {
+    chapter: 15,
+    verse: 7,
+    sanskrit: 'ममैवांशो जीवलोके जीवभूतः सनातनः। मनःषष्ठानीन्द्रियाणि प्रकृतिस्थानि कर्षति॥',
+    transliteration: 'mamaivāṁśho jīva-loke jīva-bhūtaḥ sanātanaḥ, manaḥ-ṣhaṣhṭhānīndriyāṇi prakṛiti-sthāni karṣhati',
+    translation: 'The living entities in this conditioned world are My eternal, fragmental parts. Due to conditioned life, they are struggling very hard with the six senses, which include the mind.',
+    commentary: 'Krishna reveals the eternal relationship between the living entity and Himself: every living being is an eternal fragment of the Supreme. This belonging to the Divine is not something we acquire; it is our original nature. The restlessness we feel in material life is the struggle of a soul seeking to remember that relationship.'
+  },
+  {
+    chapter: 3,
+    verse: 30,
+    sanskrit: 'मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा। निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः॥',
+    transliteration: 'mayi sarvāṇi karmāṇi sannyasyādhyātma-cetasā, nirāśhīr nirmamo bhūtvā yudhyasva vigata-jvaraḥ',
+    translation: 'Just as an ordinary person performs duties without attachment for himself, O Bharata, so should you act, offering all your works to Me, with a mind fixed on the Self, free from desires and egoism, free from mental distress.',
+    commentary: 'Krishna instructs Arjuna to dedicate all activities to Him. Offering one\u2019s work to the Divine transforms ordinary duty into spiritual practice: action becomes service, and the weight of personal ownership over results is set down. This is the bridge between everyday responsibility and spiritual life.'
+  },
+  {
     chapter: 9,
     verse: 27,
     sanskrit: 'यत्करोषि यदश्नासि यज्जुहोषि ददासि यत्। यत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम्॥',
@@ -143,6 +175,30 @@ export const gitaVerses: GitaVerse[] = [
     transliteration: 'mukta-saṅgo \u2019nahaṁ-vādī dhṛity-utsāha-samanvitaḥ, siddhy-asiddhyor nirvikāraḥ kartā sāttvika uchyate',
     translation: 'The worker who is free from attachment, who is not egoistic, who is endowed with firmness and enthusiasm, and who is unchanged in success and failure, is said to be situated in the mode of goodness.',
     commentary: 'Krishna describes sattvic action: work performed with determination and enthusiasm, free from attachment and ego, and undisturbed by success or failure. This verse teaches that true steadfastness is not the absence of setbacks but the refusal to let them define or defeat us.'
+  },
+  {
+    chapter: 18,
+    verse: 46,
+    sanskrit: 'यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम्। स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः॥',
+    transliteration: 'yataḥ pravṛittir bhūtānāṁ yena sarvam idaṁ tatam, sva-karmaṇā tam abhyarchya siddhiṁ vindati mānavaḥ',
+    translation: 'By worship of the Lord, who is the source of all beings and who is all-pervading, a person can attain perfection through performing their own work.',
+    commentary: 'Krishna teaches that one\u2019s ordinary occupation can become worship. Work performed as an offering to the Supreme, rather than merely for personal gain, becomes a path of spiritual advancement. This verse dignifies everyday labor: no duty is too mundane to be connected with the Divine.'
+  },
+  {
+    chapter: 18,
+    verse: 65,
+    sanskrit: 'मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु। मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः॥',
+    transliteration: 'man-manā bhava mad-bhakto mad-yājī māṁ namaskuru, mām evaiṣhyasi yuktvaivam ātmānaṁ mat-parāyaṇaḥ',
+    translation: 'Always think of Me, become My devotee, worship Me and offer your homage to Me. Thus you will come to Me without fail. I promise you this because you are My very dear friend.',
+    commentary: 'Near the close of the Gita, Krishna reveals the heart of spiritual life: a personal, loving relationship with Him. Bhakti, devotional service, is not one option among many; it is the ultimate purpose of human life. The Divine is not a distant force but a dear friend inviting a reciprocal relationship of love.'
+  },
+  {
+    chapter: 18,
+    verse: 66,
+    sanskrit: 'सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज। अहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥',
+    transliteration: 'sarva-dharmān parityajya mām ekaṁ śharaṇaṁ vraja, ahaṁ tvāṁ sarva-pāpebhyo mokṣhayiṣhyāmi mā śhuchaḥ',
+    translation: 'Abandon all varieties of dharma and simply surrender unto Me. I shall deliver you from all sinful reactions. Do not fear.',
+    commentary: 'The final instruction of the Gita, and its essence. Krishna calls for surrender, not as defeat, but as the trusting placing of one\u2019s life in the hands of the Divine. Dharma here refers to all varieties of religious and moral duties; Krishna asks Arjuna to rise above even these, to the simplest and highest principle: full loving reliance on Him.'
   },
   {
     chapter: 18,

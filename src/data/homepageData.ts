@@ -32,7 +32,7 @@ export const lifeTopics: LifeTopic[] = [
   { id: 'fear', name: 'Fear', description: 'Meet what scares you with courage', icon: ShieldAlert, link: '/wisdom/fear' },
   { id: 'relationships', name: 'Relationships', description: 'Navigate connection and conflict', icon: Users, link: '/wisdom/relationships' },
   { id: 'failure', name: 'Failure', description: 'Rise with wisdom, not regret', icon: TrendingDown, link: '/wisdom/failure' },
-  { id: 'purpose', name: 'Purpose', description: 'Discover what you are here for', icon: Compass, link: '/mindfulness' },
+  { id: 'purpose', name: 'Purpose', description: 'Discover what you are here for', icon: Compass, link: '/wisdom/purpose' },
   { id: 'loneliness', name: 'Loneliness', description: 'Find companionship within', icon: Moon, link: '/mindfulness' },
   { id: 'work-pressure', name: 'Work & Pressure', description: 'Act with steadiness under strain', icon: Briefcase, link: '/mindfulness' },
   { id: 'self-control', name: 'Self-Control', description: 'Master the impulses that drive you', icon: Hand, link: '/mindfulness' },

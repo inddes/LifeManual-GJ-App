@@ -568,6 +568,120 @@ export const wisdomTopics: Record<string, WisdomTopic> = {
       },
     ],
   },
+  purpose: {
+    slug: 'purpose',
+    title: 'Purpose',
+    eyebrow: 'Wisdom for Purpose',
+    headline: 'When you wonder what your life is really for',
+    introduction:
+      'This journey explores Bhagavad Gita teachings on the eternal self, dharma, our relationship with Krishna, and the deeper purpose of human life. It is written for anyone who has ever asked, why am I here? No prior knowledge of the Gita is needed. It is an invitation to sit with timeless wisdom and let it speak to your experience.',
+    durationLabel: 'About 10 minutes',
+    understanding: {
+      heading: 'What am I really searching for when I search for purpose?',
+      paragraphs: [
+        'Almost everyone, at some point, pauses and asks a question that is hard to put down: Why am I here? It can surface in a quiet moment after a busy day, or in the middle of a life that looks successful from the outside. It is not a sign that something has gone wrong. It may be the most honest question we ever ask.',
+        'Part of the search comes from how we see ourselves. From childhood we learn to describe ourselves by what we do and what we have: a profession, a family name, a personality, a circle of friends, a list of achievements. These are real parts of life, but they shift with time. The body changes, careers change, roles change. When identity rests only on things that change, a quiet anxiety follows: if all of this is who I am, what happens when it changes?',
+        'There is another puzzle the search reveals. Many people achieve what they set out to achieve and still feel unfulfilled. Earning, achieving and accumulating can be genuinely satisfying for a while, and there is nothing wrong with wanting a good life. But there seems to be a floor to that satisfaction, a place it cannot reach. A question remains beneath it: is this all there is?',
+        'The Bhagavad Gita offers a way through these questions, not by dismissing everyday life but by giving it a deeper foundation. It distinguishes between temporary goals, which have their place, and a deeper spiritual purpose, which does not change with circumstances. In the Gita\u2019s teaching, dharma, a Sanskrit word meaning duty or right action in accordance with our spiritual nature, is not about finding the perfect career or following a passion. It is about living in a way that is aligned with what we truly are, and what we are, the Gita says, is more than the roles we play.',
+        'And when the question feels heaviest, when you feel lost and cannot see a path, the Gita does not ask you to first find the answer and then live. It invites you to begin where you are: with your responsibilities, your relationships, your daily work, and to discover that these can become part of a spiritual life rather than an obstacle to one.',
+      ],
+      transition:
+        'The Gita does not hand us a purpose the way a map hands us a destination. It changes how we see ourselves, and from that new vision, purpose begins to come into focus.',
+    },
+    scriptureTeachings: [
+      {
+        verseRef: { chapter: 2, verse: 20 },
+        whyItMatters:
+          'This is where the Gita\u2019s answer to the question, who am I, begins. Krishna teaches that the self, the atma or soul, is unborn and eternal: it was never created and can never be destroyed. You are not the body, the profession, the achievements, or the social identity, all of which change. You are the conscious being present through all of those changes. This is not a bleak idea but a liberating one: your worth does not rise and fall with your circumstances.',
+        applyItToday:
+          'Sit quietly for a moment and list the labels you use for yourself: a job title, a family role, a personality trait. Then ask: which of these has already changed in my lifetime? What has remained constant through all of those changes? Rest your attention on that constant presence.',
+      },
+      {
+        verseRef: { chapter: 15, verse: 7 },
+        whyItMatters:
+          'Krishna reveals something remarkable about identity: every living being is an eternal fragment of Him. This is the Gaudiya Vaishnava understanding at its core, we belong to the Divine, and our restlessness in this world comes from forgetting that belonging. The feeling that something is missing, even when life is outwardly full, is the soul remembering that it is meant for a relationship greater than anything material.',
+        applyItToday:
+          'The next time success leaves you feeling unexpectedly empty, do not judge the feeling. Consider it a signal. You are made for something deeper than acquisition. Let that emptiness point you toward the question it is really asking, not what can I get next, but what am I for?',
+      },
+      {
+        verseRef: { chapter: 9, verse: 27 },
+        whyItMatters:
+          'This verse is where spiritual purpose meets ordinary life. Krishna asks not that we abandon our work, family, or responsibilities, but that we offer whatever we do to Him. A career, a household, a meal cooked for someone, a task done with care, all of it can become an act of devotion. Everyday life does not compete with spiritual purpose; it becomes its vehicle.',
+        applyItToday:
+          'Choose one ordinary task you will do today anyway, answering an email, preparing food, tidying a room. Before you begin, silently offer it to Krishna. Do it with full attention, and notice how the task feels when it is done as an offering rather than a chore.',
+      },
+      {
+        verseRef: { chapter: 18, verse: 66 },
+        whyItMatters:
+          'The final instruction of the Gita, and its essence. After teaching duty, action, and knowledge, Krishna asks for something simpler and more intimate: surrender, in Sanskrit sharana, taking shelter of Him in trust. This is not passivity or giving up on life. It is the placing of one\u2019s whole existence, with its questions and imperfections, into a relationship of loving reliance on the Divine. Bhakti, loving devotional service, is what the Gita finally points to as the deepest purpose of human life.',
+        applyItToday:
+          'Hold one worry about your future, one thing you cannot control. In a quiet moment, imagine placing it deliberately in Krishna\u2019s hands, the way one sets down a heavy bag. This is a small beginning of surrender, a practice of trust rather than a single dramatic act.',
+      },
+    ],
+    reflections: [
+      {
+        id: 'r1',
+        question: 'Who am I when I look beyond my achievements, possessions and social roles?',
+      },
+      {
+        id: 'r2',
+        question: 'What am I currently pursuing, and why?',
+      },
+      {
+        id: 'r3',
+        question: 'Which experiences bring me a deeper sense of meaning?',
+      },
+      {
+        id: 'r4',
+        question: 'Am I living primarily for temporary satisfaction or something more lasting?',
+      },
+      {
+        id: 'r5',
+        question: 'How could I connect my everyday responsibilities with spiritual growth?',
+      },
+      {
+        id: 'r6',
+        question: 'What would change if I began seeing my life as an opportunity to serve Krishna?',
+      },
+    ],
+    practice: {
+      heading: 'Live with deeper purpose',
+      intro:
+        'A short practice to begin living with spiritual consciousness. This is not an exercise that will instantly reveal your entire purpose. It is a first, practical step, one small way to bring the sacred into an ordinary day.',
+      steps: [
+        { number: 1, text: 'Spend a quiet moment reflecting on what currently gives your life meaning.' },
+        { number: 2, text: 'Identify one everyday responsibility or activity you will do today anyway.' },
+        { number: 3, text: 'Consider how that activity could become an act of sincere service.' },
+        { number: 4, text: 'Set a simple spiritual intention before beginning it.' },
+        { number: 5, text: 'Perform the activity with care, attention and sincerity.' },
+        { number: 6, text: 'Afterwards, reflect on offering the activity and its results to Krishna.' },
+      ],
+      intention: 'Let whatever I do today be an offering.',
+      durationSeconds: 120,
+    },
+    relatedContent: [
+      {
+        label: 'Read the related Bhagavad Gita verses',
+        description: 'Browse all available verses with Sanskrit, translation, and commentary.',
+        link: '/mindfulness',
+      },
+      {
+        label: 'Begin with Step In',
+        description: 'Gentle answers for beginner questions: Why am I here? Who am I? Who is Krishna? What is bhakti?',
+        link: '/stepin',
+      },
+      {
+        label: 'Explore the Meditation page',
+        description: 'Guided meditation sessions to steady the mind for inner reflection.',
+        link: '/meditation',
+      },
+      {
+        label: 'Back to all LifeManual journeys',
+        description: 'Return to the homepage and explore other life situations.',
+        link: '/#what-are-you-facing',
+      },
+    ],
+  },
   fear: {
     slug: 'fear',
     title: 'Fear',
