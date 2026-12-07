@@ -786,6 +786,120 @@ export const wisdomTopics: Record<string, WisdomTopic> = {
       },
     ],
   },
+  loneliness: {
+    slug: 'loneliness',
+    title: 'Loneliness',
+    eyebrow: 'Wisdom for Loneliness',
+    headline: 'When being alone feels like being unseen',
+    introduction:
+      'This journey explores Bhagavad Gita teachings on the Divine\u2019s presence within the heart, our eternal relationship with Krishna, and the warmth of spiritual association. It is written for anyone who has felt unseen, disconnected, or alone. It is not a treatment for chronic loneliness or any mental health condition, and reaching out for human support is always worthwhile. It is an invitation to sit with timeless wisdom and let it speak to your experience.',
+    durationLabel: 'About 10 minutes',
+    understanding: {
+      heading: 'What is loneliness really asking for?',
+      paragraphs: [
+        'Loneliness does not always look the way we expect it to. It can arrive in a crowded room, in a family home, in a workplace full of colleagues. It can follow the loss of a relationship, a move to a new city, a change in health or circumstance, or the quiet drift of friends moving through different seasons of life. Sometimes it is not the absence of people at all, but the absence of being understood, the sense that no one quite sees who we really are.',
+        'It helps to distinguish solitude from loneliness. Solitude can be restful, even nourishing: time alone that we have chosen, where we keep ourselves company. Loneliness is different. It is the ache of wanting connection that is not there, a gap between the connection we have and the connection we need. That ache is not a flaw in us. The need for companionship, affection and meaningful relationships is a genuinely human need, and the Gita does not dismiss it.',
+        'Neither does loneliness say anything about the strength of our faith or our spiritual progress. Feeling alone does not mean we have failed spiritually. Some of the deepest spiritual seekers have known profound loneliness. The feeling is a human experience, not a spiritual verdict.',
+        'What loneliness is asking for is usually deeper than company. Beneath the wish for people around us is often a wish to be known, to belong, to matter to someone, and to be at peace in our own presence. Those longings deserve to be taken seriously, both in how we care for ourselves and in how we reach toward others.',
+        'The Bhagavad Gita speaks into this longing from a direction we might not expect. It does not say that spiritual life replaces human connection. It says something more surprising: that there is a friend present within the heart of every living being, closer than anyone external, who has never stopped caring for us, and that this relationship, far from making us withdraw from people, can give us a steadier foundation from which to seek and cherish human companionship.',
+      ],
+      transition:
+        'The Gita does not promise that loneliness will vanish overnight. It reveals a friendship that has been present all along, and a path toward connection that includes, rather than replaces, the people in our lives.',
+    },
+    scriptureTeachings: [
+      {
+        verseRef: { chapter: 5, verse: 29 },
+        whyItMatters:
+          'Krishna describes Himself as the suhrit, the well-wishing friend of all living beings. This is a striking claim: the Supreme wishes us well, personally and constantly. This friendship is not something we must earn through perfection. It is the Divine\u2019s own disposition toward every soul. For one who feels unseen or uncared for, the Gita offers this anchor: there is one friend whose goodwill toward you has never wavered and never will.',
+        applyItToday:
+          'In a quiet moment, try speaking to Krishna as a friend rather than a distant deity. Share something honest, a worry, a hope, a complaint even. The Gita\u2019s teaching begins with trust that you are being heard.',
+      },
+      {
+        verseRef: { chapter: 18, verse: 61 },
+        whyItMatters:
+          'Krishna reveals that the Supreme Lord is situated within the hearts of all living beings. This indwelling presence is known as Paramatma, the Supersoul: the Divine dwelling in the innermost place, nearer to us than our own breath. However empty a room may be, this presence remains. And it is not with us alone; the same Lord dwells in every heart we meet, which quietly changes how we might see everyone around us.',
+        applyItToday:
+          'The next time you feel alone, pause and place a hand over your heart. Remember that the friend who wishes you well is closer than any distance. This does not erase the wish for human company; it steadies you while you seek it.',
+      },
+      {
+        verseRef: { chapter: 15, verse: 7 },
+        whyItMatters:
+          'Every living being is an eternal fragment of Krishna. This is the relationship loneliness often points to without our realizing it: the restlessness of the heart is the soul remembering that it belongs to the Divine. Bhakti, the path of loving devotional service, is the Gita\u2019s way of reawakening that relationship, of turning a vague longing for belonging into a living connection with the One to whom we have always belonged.',
+        applyItToday:
+          'When the feeling of not belonging arises, consider that it may be a homing signal rather than a wound. You were made for a relationship with the Divine. Let the longing lead you gently toward remembrance, prayer, or a moment of offering, rather than toward despair.',
+      },
+      {
+        verseRef: { chapter: 10, verse: 9 },
+        whyItMatters:
+          'Krishna describes devotees who find deep satisfaction and joy in discussing Him and enlightening one another. This is sadhu-sanga, the company of those on a spiritual path, and the Gita presents it as a genuine source of happiness and connection. Spiritual friendship does not replace human companionship; it adds a dimension to it. Sharing what is most meaningful to us with others who are also seeking is one of the warmest forms of connection a person can know.',
+        applyItToday:
+          'Consider one small step toward spiritual association: a conversation with someone who shares your values, a gathering, a study group, or even an online community. Connection often begins with one honest exchange about what matters to us.',
+      },
+    ],
+    reflections: [
+      {
+        id: 'r1',
+        question: 'When do I feel most lonely, and what kind of connection am I seeking?',
+      },
+      {
+        id: 'r2',
+        question: 'Do I sometimes feel disconnected even when surrounded by others?',
+      },
+      {
+        id: 'r3',
+        question: 'What qualities do I value in a meaningful friendship?',
+      },
+      {
+        id: 'r4',
+        question: 'How might remembering Krishna\u2019s presence change the way I experience solitude?',
+      },
+      {
+        id: 'r5',
+        question: 'Is there someone I could reach out to today?',
+      },
+      {
+        id: 'r6',
+        question: 'How could I begin developing meaningful spiritual association?',
+      },
+    ],
+    practice: {
+      heading: 'From loneliness to connection',
+      intro:
+        'A short practice to meet loneliness gently and take one small step toward connection, with Krishna and with people. No prior spiritual knowledge is needed. These steps are simply an invitation.',
+      steps: [
+        { number: 1, text: 'Find a comfortable and quiet place where you will not be interrupted for a few minutes.' },
+        { number: 2, text: 'Acknowledge your feelings honestly, without judging yourself for having them.' },
+        { number: 3, text: 'Gently reflect on Krishna\u2019s presence within your heart: the friend who wishes you well is nearer than any distance.' },
+        { number: 4, text: 'Spend a few minutes remembering Krishna in whatever way feels natural, perhaps by quietly chanting or repeating His name.' },
+        { number: 5, text: 'Identify one person you could contact today, or one small act of kindness you could offer someone.' },
+        { number: 6, text: 'Consider one small step toward spiritual association, a conversation, a community, a shared practice, and hold it as a possibility rather than a demand.' },
+      ],
+      intention: 'Let me remember the friend who is always near, and reach toward others with warmth.',
+      durationSeconds: 120,
+    },
+    relatedContent: [
+      {
+        label: 'Read the related Bhagavad Gita verses',
+        description: 'Browse all available verses with Sanskrit, translation, and commentary.',
+        link: '/mindfulness',
+      },
+      {
+        label: 'Begin with Step In',
+        description: 'Gentle answers for beginner questions: Who am I? Who is Krishna? What is bhakti?',
+        link: '/stepin',
+      },
+      {
+        label: 'Explore the Meditation page',
+        description: 'Guided meditation sessions to bring steadiness and inner peace.',
+        link: '/meditation',
+      },
+      {
+        label: 'Back to all LifeManual journeys',
+        description: 'Return to the homepage and explore other life situations.',
+        link: '/#what-are-you-facing',
+      },
+    ],
+  },
 };
 
 export const getTopic = (slug: string): WisdomTopic | undefined => wisdomTopics[slug];

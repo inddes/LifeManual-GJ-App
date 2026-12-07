@@ -201,6 +201,38 @@ export const gitaVerses: GitaVerse[] = [
     commentary: 'The final instruction of the Gita, and its essence. Krishna calls for surrender, not as defeat, but as the trusting placing of one\u2019s life in the hands of the Divine. Dharma here refers to all varieties of religious and moral duties; Krishna asks Arjuna to rise above even these, to the simplest and highest principle: full loving reliance on Him.'
   },
   {
+    chapter: 5,
+    verse: 29,
+    sanskrit: 'भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम्। सुहृदं सर्वभूतानां ज्ञात्वा मां शान्तिमृच्छति॥',
+    transliteration: 'bhoktāraṁ yajña-tapasāṁ sarva-loka-maheśhvaram, suhṛidaṁ sarva-bhūtānāṁ jñātvā māṁ śhāntim ṛichchhati',
+    translation: 'A person in full consciousness of Me, knowing Me to be the supreme enjoyer of all sacrifices and austerities, the Supreme Lord of all planets and demigods, and the benefactor and well-wishing friend of all living entities, attains peace from the pangs of material miseries.',
+    commentary: 'Krishna reveals Himself as the suhrit, the well-wishing friend of every living being. This friendship is not earned by qualification; it is the Divine\u2019s own disposition toward us. For one who feels alone, this verse offers a profound truth: there is a friend who knows us completely and wishes only our good, nearer to us than we may realize.'
+  },
+  {
+    chapter: 6,
+    verse: 30,
+    sanskrit: 'यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति। तस्याहं न प्रणश्यामि स च मे न प्रणश्यति॥',
+    transliteration: 'yo māṁ paśhyati sarvatra sarvaṁ cha mayi paśhyati, tasyāhaṁ na praṇashyāmi sa cha me na praṇashyati',
+    translation: 'For one who sees Me everywhere and sees all things in Me, I am never lost, nor is he ever lost to Me.',
+    commentary: 'Krishna describes the vision of one who perceives His presence in all things and all things within Him. This mutual seeing, Krishna never losing sight of such a person, speaks directly to the heart\u2019s longing to be known. To cultivate this vision is to discover that we are never truly unseen.'
+  },
+  {
+    chapter: 10,
+    verse: 9,
+    sanskrit: 'मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम्। कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च॥',
+    transliteration: 'mach-chittā mad-gata-prāṇā bodhayantaḥ parasparam, kathayantaśh cha māṁ nityaṁ tuṣhyanti cha ramanti cha',
+    translation: 'The thoughts of My pure devotees dwell in Me, their lives are fully devoted to My service, and they derive great bliss and satisfaction by always discussing Me and enlightening one another about Me.',
+    commentary: 'Krishna describes the joy of spiritual association: devotees who enlighten one another, talk about Him, and find deep satisfaction in that exchange. Sadhu-sanga, the company of those who encourage our spiritual growth, is presented here not as duty but as a source of genuine happiness and connection.'
+  },
+  {
+    chapter: 18,
+    verse: 61,
+    sanskrit: 'ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति। भ्रामयन्सर्वभूतानि यन्त्रारूढानि मायया॥',
+    transliteration: 'īśhvaraḥ sarva-bhūtānāṁ hṛid-deśhe \u2019rjuna tiṣhṭhati, bhrāmayan sarva-bhūtāni yantrārūḍhāni māyayā',
+    translation: 'The Supreme Lord is situated in everyone\u2019s heart, O Arjuna, and is directing the wanderings of all living entities, who are seated as on a machine, made of the material energy.',
+    commentary: 'Krishna reveals that the Supreme Lord, known as Paramatma, the Supersoul, resides within the hearts of all living beings. No one is ever truly alone: the Divine is present in the innermost place, closer than any external companion could be. This presence accompanies every soul through every circumstance of life.'
+  },
+  {
     chapter: 18,
     verse: 78,
     sanskrit: 'यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः। तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥',
