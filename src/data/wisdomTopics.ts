@@ -900,6 +900,127 @@ export const wisdomTopics: Record<string, WisdomTopic> = {
       },
     ],
   },
+  'work-pressure': {
+    slug: 'work-pressure',
+    title: 'Work & Pressure',
+    eyebrow: 'Wisdom for Work & Pressure',
+    headline: 'Carrying your responsibilities with a steadier heart',
+    introduction:
+      'Whether you are an employee facing deadlines, a business owner carrying a payroll, a student under exam pressure, or a parent holding a household together, the weight of work and responsibility is one of the most constant pressures of modern life. This journey explores Bhagavad Gita teachings on doing one\u2019s duty wholeheartedly while releasing the anxiety of results, transforming everyday work into spiritual practice, and living in a balanced, regulated way. It is not a substitute for professional advice on workplace problems, and it never asks you to accept exploitation or unreasonable demands; it is an invitation to carry the responsibilities you already have with greater steadiness and inner freedom.',
+    durationLabel: 'About 10 minutes',
+    understanding: {
+      heading: 'Why does work weigh so heavily?',
+      paragraphs: [
+        'Modern working life asks a great deal of us. Deadlines arrive in waves, inboxes refill overnight, and the pressure to perform rarely announces itself before it is felt. For an employee it may be the fear of falling short of expectations; for a business owner, the responsibility for others\u2019 livelihoods; for a student, the weight of a future that depends on results; for a parent, the endless juggling of providing, caring and keeping everything running. The details differ, but the strain is recognizably the same.',
+        'Part of the pressure is comparison. We measure our career progress against colleagues, classmates and curated highlights online, and we seek recognition, promotion and approval as proof that our effort means something. Even genuine achievements can feel strangely unfinished: exhaustion after success, restlessness on the weekend, or the sense of running a race whose finish line keeps moving.',
+        'Work also refuses to stay in its allotted hours. Many of us carry it home in our heads, replaying conversations, rehearsing tomorrow\u2019s problems and checking messages late into the evening. Balancing work, family and any spiritual or personal life can begin to feel like three demands pulling on the same small piece of us.',
+        'None of this means we are weak or ungrateful. Wanting to do our work well, provide for the people we love and be respected for it is natural and worthy of respect. The Gita does not ask us to stop caring about our responsibilities; it speaks to the exhaustion that comes when our sense of worth is chained entirely to outcomes we can never fully control.',
+        'The Bhagavad Gita offers a different way to hold the same life: to perform our duties with full sincerity and attention, while releasing the grip of results; to see our everyday work as something that can be offered, not merely endured; and to live in a regulated, balanced way that leaves room for rest, family and spiritual practice. This steadiness does not come from caring less, but from placing our effort on surer ground.',
+      ],
+      transition:
+        'The Gita\u2019s promise is not a lighter workload but a lighter heart: the same duties, performed with devotion instead of dread.',
+    },
+    scriptureTeachings: [
+      {
+        verseRef: { chapter: 2, verse: 47 },
+        whyItMatters:
+          'This is the Gita\u2019s central teaching on action: we have the right to perform our duties, but never to the fruits of those actions. Krishna does not say to work less or care less; He says to give ourselves fully to the effort and release our claim on the outcome. Responsible effort and excessive attachment to results are two different things. The first is our duty; the second is a burden we add on top of it, and one the results were never ours to carry.',
+        applyItToday:
+          'Take one responsibility you are carrying and separate it into two parts: the sincere effort you can make today, and the outcome you cannot fully control. Give your attention to the first and consciously set down the second, as often as it returns.',
+      },
+      {
+        verseRef: { chapter: 2, verse: 48 },
+        whyItMatters:
+          'Krishna asks us to perform our duties with evenness of mind, in success and in failure alike. This equanimity, known as yoga-sthah, is not indifference; it is a steadiness that does not collapse in setback or inflate in triumph. For working life it is quietly radical: the review that goes badly and the promotion that goes well both pass through the same unshaken heart, which remains free to do the next thing well.',
+        applyItToday:
+          'After your next success or setback at work, pause before reacting. Notice how much of your peace rose or fell with the result, and gently remind yourself that your worth was not actually on the scoreboard.',
+      },
+      {
+        verseRef: { chapter: 3, verse: 30 },
+        whyItMatters:
+          'Krishna asks Arjuna to perform his duties, dedicating all actions to Him, with consciousness resting in the Divine and without expectation of personal gain. This is karma-yoga, the path of transforming ordinary work into spiritual practice. Work offered in this way is not reduced to a productivity technique; it becomes an act of devotion. The same report, the same shift, the same household task, done for Krishna\u2019s satisfaction, carries a different weight and leaves a different residue.',
+        applyItToday:
+          'Choose one ordinary task in your working day and, before starting it, quietly offer it to Krishna. Let the quality of your attention be the offering, rather than the recognition you receive for it.',
+      },
+      {
+        verseRef: { chapter: 6, verse: 17 },
+        whyItMatters:
+          'Krishna teaches that a balanced life, temperate in eating, sleeping, working and recreation, becomes the ground on which spiritual practice removes sorrow. Devotion here is not sustained by exhaustion; it is sustained by regulation. Rest, honest recreation, and reasonable hours are not failures of commitment but part of a disciplined life. And this teaching says nothing about accepting unreasonable demands: a life out of balance because of exploitation is precisely what regulation protects us from.',
+        applyItToday:
+          'Review your week honestly: are eating, sleeping, working and recreation in a livable balance, or is one consuming the rest? Adjust one habit, however small, in the direction of the life Krishna describes.',
+      },
+      {
+        verseRef: { chapter: 18, verse: 46 },
+        whyItMatters:
+          'Krishna explains that by performing one\u2019s own work, whatever it is, a person can worship the Supreme Lord who is present in all beings. This quietly redefines success. Salary, status and recognition have their place, but they are not the measure of a working life. Work done as worship, with sincerity and as an offering, has value that no appraisal captures and no downturn can take away.',
+        applyItToday:
+          'At the end of the day, review your work not only by what you achieved but by how you did it: with integrity, attention and goodwill. Let that, more than the scoreboard, be the success you take home.',
+      },
+    ],
+    reflections: [
+      {
+        id: 'r1',
+        question: 'Is my sense of self-worth dependent on my professional achievements?',
+      },
+      {
+        id: 'r2',
+        question: 'Am I focusing more on my responsibilities or worrying about their results?',
+      },
+      {
+        id: 'r3',
+        question: 'Which expectations are creating unnecessary pressure?',
+      },
+      {
+        id: 'r4',
+        question: 'Am I making enough time for rest, family and spiritual practice?',
+      },
+      {
+        id: 'r5',
+        question: 'How can I perform my work with greater sincerity and less attachment?',
+      },
+      {
+        id: 'r6',
+        question: 'How might my working day change if I offered my efforts to Krishna?',
+      },
+    ],
+    practice: {
+      heading: 'Transform your working day',
+      intro:
+        'A short, realistic practice for a busy schedule. It does not promise that workplace stress will disappear or that success will follow; it simply offers a way to carry your responsibilities with more sincerity and less weight. Take what helps.',
+      steps: [
+        { number: 1, text: 'Before beginning work, spend a quiet moment remembering Krishna.' },
+        { number: 2, text: 'Identify your most important responsibility for the day.' },
+        { number: 3, text: 'Set an intention to perform it with sincerity, integrity and attention.' },
+        { number: 4, text: 'Focus on the task rather than repeatedly worrying about its outcome.' },
+        { number: 5, text: 'Take appropriate breaks and make time for spiritual remembrance.' },
+        { number: 6, text: 'At the end of the day, reflect on your efforts and offer their results to Krishna.' },
+      ],
+      intention: 'Let me work with sincerity, release the results, and keep my heart steady in success and failure alike.',
+      durationSeconds: 120,
+    },
+    relatedContent: [
+      {
+        label: 'Read the related Bhagavad Gita verses',
+        description: 'Browse all available verses with Sanskrit, translation, and commentary.',
+        link: '/mindfulness',
+      },
+      {
+        label: 'Begin with Step In',
+        description: 'Gentle answers for beginner questions: Who am I? Who is Krishna? What is bhakti?',
+        link: '/stepin',
+      },
+      {
+        label: 'Explore the Meditation page',
+        description: 'Guided meditation sessions to bring steadiness and inner peace.',
+        link: '/meditation',
+      },
+      {
+        label: 'Back to all LifeManual journeys',
+        description: 'Return to the homepage and explore other life situations.',
+        link: '/#what-are-you-facing',
+      },
+    ],
+  },
 };
 
 export const getTopic = (slug: string): WisdomTopic | undefined => wisdomTopics[slug];

@@ -233,6 +233,14 @@ export const gitaVerses: GitaVerse[] = [
     commentary: 'Krishna reveals that the Supreme Lord, known as Paramatma, the Supersoul, resides within the hearts of all living beings. No one is ever truly alone: the Divine is present in the innermost place, closer than any external companion could be. This presence accompanies every soul through every circumstance of life.'
   },
   {
+    chapter: 6,
+    verse: 17,
+    sanskrit: 'युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु। युक्तस्वप्नावबोधस्य योगो भवति दुःखहा॥',
+    transliteration: 'yuktāhāra-vihārasya yukta-ceṣṭasya karmasu, yukta-svapnāvabodhasya yogo bhavati duḥkha-hā',
+    translation: 'He who is temperate in his habits of eating, sleeping, working and recreation can mitigate all material pains by practicing the yoga system.',
+    commentary: 'Krishna teaches that spiritual life is lived through regulation, not renunciation of responsibility. Eating, sleeping, working and recreation, when kept balanced and moderate, become supports for practice rather than obstacles. For one carrying heavy responsibilities, this verse is a quiet permission: rest, recreation and honest work are not failures of devotion but the steady ground on which a spiritual life is built.'
+  },
+  {
     chapter: 18,
     verse: 78,
     sanskrit: 'यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः। तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥',
