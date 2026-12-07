@@ -1021,6 +1021,132 @@ export const wisdomTopics: Record<string, WisdomTopic> = {
       },
     ],
   },
+  'self-control': {
+    slug: 'self-control',
+    title: 'Self-Control',
+    eyebrow: 'Wisdom for Self-Control',
+    headline: 'Make the mind your friend, not your master',
+    introduction:
+      'We all know the feeling: promising ourselves we will focus, then reaching for the phone; deciding to change a habit, then repeating it by lunchtime; wanting to keep a spiritual routine, then watching the day swallow it. This journey explores Bhagavad Gita teachings on the mind, the senses, desire and discipline. It is written with warmth for anyone who has struggled, not with shame for those who have slipped. Nothing here promises instant freedom from unwanted desires, compulsive behaviours or addictions, which may call for professional support; what it offers is a compassionate, time-tested way of working with the mind rather than endlessly fighting it.',
+    durationLabel: 'About 10 minutes',
+    understanding: {
+      heading: 'Why does self-control feel so hard?',
+      paragraphs: [
+        'The struggle is rarely for lack of trying. We resolve to focus and drift within minutes; we decide to reply calmly and hear our own sharp tone instead; we plan a morning of prayer or meditation and scroll through it instead. The mind wanders, the senses reach for what is near, and distractions, phones, feeds and notifications, are engineered by some of the most talented people alive to win exactly that contest. Losing to them does not make us weak; it makes us human.',
+        'Around the distractions live older companions: procrastination, impulsive reactions, habits we have outgrown but not outlived, and the steady pull of immediate pleasure over long-term wellbeing. We know the biscuit, the extra episode, the angry reply will cost us later, and we choose them anyway. Then we judge ourselves for the choosing, and the shame becomes its own weight.',
+        'Many of us respond the only way we have been taught: suppression and willpower. We grit our teeth, white-knuckle our way through a week, and quietly conclude we are failures when it collapses. The Gita suggests a different diagnosis. The problem is not that we lack force; it is that force alone cannot remove a desire, because the taste for what we are giving up remains. Something stronger than the desire has to be on offer.',
+        'There is also a spiritual frustration of its own: we may genuinely want a consistent practice, and find that routine is the first casualty of a chaotic week. This, too, is not a verdict on our devotion. Regulated living is itself a discipline the Gita teaches and trains, not a prerequisite we must already possess.',
+        'The Bhagavad Gita\u2019s approach is quietly hopeful. It does not ask us to hate the body, suppress every emotion or punish ourselves into shape. It explains how the mind works, how desire gathers strength, and how the mind and senses, rather than being merely restrained, can be positively engaged in something meaningful, ultimately in the service of Krishna. A mind given something better does not have to be endlessly wrestled into place.',
+      ],
+      transition:
+        'The Gita does not offer a stronger grip but a wiser relationship with the mind: understand it, feed it something higher, and let discipline grow gently.',
+    },
+    scriptureTeachings: [
+      {
+        verseRef: { chapter: 6, verse: 5 },
+        whyItMatters:
+          'Krishna delivers a striking truth: by the mind one can elevate oneself, and by the mind one can degrade oneself, for the mind can be either friend or enemy. This reframes the whole struggle. The mind is not an enemy to be destroyed, nor a master to be obeyed; it is a power to be won over. The uncontrolled mind drifts our decisions, our reactions and our days, but the trained mind becomes the closest ally we have.',
+        applyItToday:
+          'Notice one decision today that the mind made for you before you chose it, a scroll, a snack, a sharp reply. Simply observe it without judging. Awareness of who is deciding is where friendship with the mind begins.',
+      },
+      {
+        verseRef: { chapter: 2, verse: 62 },
+        whyItMatters:
+          'Krishna maps, with startling accuracy, how the fall happens: dwelling on the objects of the senses creates attachment; attachment ripens into desire; and desire, when frustrated, erupts as anger. Impulsive action is rarely a single moment of weakness. It is the last link of a chain that began quietly, with a thought we returned to again and again, and each earlier link is a place where the chain can be broken.',
+        applyItToday:
+          'The next time an impulse feels overwhelming, see if you can trace it back: what was the small, ordinary thought you kept returning to before it grew? Back at the first link, the choice is far easier to make.',
+      },
+      {
+        verseRef: { chapter: 2, verse: 59 },
+        whyItMatters:
+          'Krishna reveals the limits of bare suppression: the embodied soul may restrain the senses, but the taste for enjoyment remains, and only by experiencing a higher taste does one truly turn away. This is why willpower so often fails; an empty space is eventually refilled. The Gita\u2019s answer is not a vacant will but a fuller heart: bhakti, loving devotion to Krishna, offers a taste of connection, purpose and joy that makes the lesser appetite loosen its grip on its own.',
+        applyItToday:
+          'Rather than only giving something up this week, add something: a verse read slowly, a quiet moment of remembrance, a small act of service. Let the higher taste be present, not just the absence.',
+      },
+      {
+        verseRef: { chapter: 6, verse: 35 },
+        whyItMatters:
+          'Arjuna protests that the mind is restless, turbulent and difficult to restrain, and Krishna agrees before answering: it is subdued by practice and by detachment. Not by a day of force, but by patient, repeated practice, abhyasa, joined with letting go, vairagya. This is deeply encouraging for anyone whose first attempts collapsed: the mind\u2019s restlessness is acknowledged by the Gita itself, and the remedy prescribed is gentleness and consistency, not violence of will.',
+        applyItToday:
+          'Choose a practice small enough that you cannot fail at it, one minute of remembrance, one verse, one intentional pause, and give it to every day, including the imperfect ones. Return matters more than intensity.',
+      },
+      {
+        verseRef: { chapter: 6, verse: 17 },
+        whyItMatters:
+          'Krishna teaches that a life regulated in eating, sleeping, working and recreation becomes the ground on which spiritual practice removes sorrow. Discipline here is not harshness toward oneself; it is a rhythm that protects what matters. Irregular living exhausts the very faculties, attention, patience, resolve, that self-control depends on, while a balanced day quietly restores them. Self-control is built as much in bedtime and meals as in moments of temptation.',
+        applyItToday:
+          'Look at the ordinary scaffolding of your day: sleep, meals, work, rest. Adjust one thing, however small, toward regularity. Steady outer habits are the unseen support of inner strength.',
+      },
+    ],
+    reflections: [
+      {
+        id: 'r1',
+        question: 'Which habits are controlling my attention and time?',
+      },
+      {
+        id: 'r2',
+        question: 'What situations make it difficult for me to exercise self-control?',
+      },
+      {
+        id: 'r3',
+        question: 'Am I pursuing temporary satisfaction at the expense of deeper fulfilment?',
+      },
+      {
+        id: 'r4',
+        question: 'What do I repeatedly think about, and how does it influence my actions?',
+      },
+      {
+        id: 'r5',
+        question: 'Which habit could I gradually replace with a more constructive or spiritual activity?',
+      },
+      {
+        id: 'r6',
+        question: 'How could I engage my mind and senses in the service of Krishna?',
+      },
+      {
+        id: 'r7',
+        question: 'What small spiritual commitment could I maintain consistently?',
+      },
+    ],
+    practice: {
+      heading: 'Make the mind your friend',
+      intro:
+        'A gentle, realistic practice for working with the mind rather than against it. It does not promise instant freedom from unwanted desires, compulsive behaviours or addictions; those journeys can be long, and may call for support. What it offers is a patient path of gradual progress, not perfection.',
+      steps: [
+        { number: 1, text: 'Identify one habit or distraction you would like to manage better.' },
+        { number: 2, text: 'Notice the circumstances and thoughts that trigger it.' },
+        { number: 3, text: 'Pause before automatically responding to the impulse.' },
+        { number: 4, text: 'Choose a constructive alternative, such as reading a Bhagavad Gita verse, chanting, remembering Krishna or performing an act of service.' },
+        { number: 5, text: 'Set one small and realistic daily commitment.' },
+        { number: 6, text: 'Reflect at the end of the day without harsh self-judgement.' },
+        { number: 7, text: 'Continue practising patiently and consistently.' },
+      ],
+      intention: 'Let me treat my mind as a friend to be trained, not an enemy to be beaten, and let small steady steps carry me.',
+      durationSeconds: 120,
+    },
+    relatedContent: [
+      {
+        label: 'Read the related Bhagavad Gita verses',
+        description: 'Browse all available verses with Sanskrit, translation, and commentary.',
+        link: '/mindfulness',
+      },
+      {
+        label: 'Begin with Step In',
+        description: 'Gentle answers for beginner questions: Who am I? Who is Krishna? What is bhakti?',
+        link: '/stepin',
+      },
+      {
+        label: 'Explore the Meditation page',
+        description: 'Guided meditation sessions to bring steadiness and inner peace.',
+        link: '/meditation',
+      },
+      {
+        label: 'Back to all LifeManual journeys',
+        description: 'Return to the homepage and explore other life situations.',
+        link: '/#what-are-you-facing',
+      },
+    ],
+  },
 };
 
 export const getTopic = (slug: string): WisdomTopic | undefined => wisdomTopics[slug];

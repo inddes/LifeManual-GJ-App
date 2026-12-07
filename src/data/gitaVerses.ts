@@ -247,6 +247,38 @@ export const gitaVerses: GitaVerse[] = [
     transliteration: 'yatra yogeśhvaraḥ kṛiṣhṇo yatra pārtho dhanur-dharaḥ, tatra śhrīr vijayo bhūtir dhruvā nītir matir mama',
     translation: 'Wherever there is Krishna, the Lord of Yoga, and wherever there is Arjuna, the wielder of the bow, there will also certainly be opulence, victory, prosperity, and righteousness. Of this I am certain.',
     commentary: 'The final verse of the Gita assures us that when divine wisdom (Krishna) and dedicated action (Arjuna) come together, success is inevitable. It represents the union of knowledge and action.'
+  },
+  {
+    chapter: 6,
+    verse: 5,
+    sanskrit: 'उद्धरेदात्मनात्मानं नात्मानमवसादयेत्। आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥',
+    transliteration: 'uddhared ātmanātmānaṁ nātmānam avasādayet, ātmaiva hy ātmano bandhur ātmaiva ripur ātmanaḥ',
+    translation: 'A man must elevate himself by his own mind, not degrade himself. The mind is the friend of the conditioned soul, and his enemy as well.',
+    commentary: 'Krishna places a remarkable responsibility and a remarkable hope in our hands: the same mind that pulls us down can lift us up. It is not an enemy to be destroyed but a power to be won over. For anyone struggling with habits and distractions, this verse reframes the battle: the goal is not to crush the mind but to befriend and train it.'
+  },
+  {
+    chapter: 2,
+    verse: 59,
+    sanskrit: 'विषया विनिवर्तन्ते निराहारस्य देहिनः। रसवर्जं रसोऽप्यस्य परं दृष्ट्वा निवर्तते॥',
+    transliteration: 'viṣhayā vinivartante nirāhārasya dehinaḥ, rasa-varjaṁ raso \u2019py asya paraṁ dṛiṣhṭvā nivartate',
+    translation: 'The embodied soul may be restricted from sense enjoyment, though the taste for sense objects remains. But, ceasing such enjoyment by experiencing a higher taste, he is fixed in consciousness.',
+    commentary: 'Krishna exposes the limits of mere repression: forced abstinence may stop the behaviour, but the taste beneath it remains, waiting for a moment of weakness. Real freedom comes not from an empty room but from a fuller heart, when a higher taste, experienced through spiritual life, makes the lesser one lose its grip. This is the Gita\u2019s profound alternative to willpower alone.'
+  },
+  {
+    chapter: 2,
+    verse: 62,
+    sanskrit: 'ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते। सङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते॥',
+    transliteration: 'dhyāyato viṣhayān puṁsaḥ saṅgas teṣhūpajāyate, saṅgāt sañjāyate kāmaḥ kāmāt krodho \u2019bhijāyate',
+    translation: 'While contemplating the objects of the senses, a person develops attachment for them, and from such attachment lust develops, and from lust anger arises.',
+    commentary: 'Krishna maps the quiet first steps of bondage: a thought dwelt upon becomes an attachment, attachment ripens into craving, and craving, when frustrated, flares into anger. The danger rarely begins with the dramatic act; it begins with an ordinary, repeated thought. Knowing the ladder\u2019s first rung is where intervention becomes possible.'
+  },
+  {
+    chapter: 2,
+    verse: 63,
+    sanskrit: 'क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः। स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति॥',
+    transliteration: 'krodhād bhavati sammohaḥ sammohāt smṛiti-vibhramaḥ, smṛiti-bhraṁśhād buddhi-nāśho buddhi-nāśhāt praṇaśhyati',
+    translation: 'From anger, complete delusion arises, and from delusion bewilderment of memory. When memory is bewildered, intelligence is lost, and when intelligence is lost, one falls down again into the material pool.',
+    commentary: 'Continuing the ladder of descent, Krishna shows how anger clouds judgement, delusion confuses memory of who we are and what we value, and lost intelligence leaves us acting against our own good. Impulsive decisions are rarely a single failure of will; they are the last step of a sequence that began much earlier, and can be interrupted much earlier.'
   }
 ];
 
