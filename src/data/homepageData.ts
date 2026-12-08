@@ -37,7 +37,7 @@ export const lifeTopics: LifeTopic[] = [
   { id: 'work-pressure', name: 'Work & Pressure', description: 'Act with steadiness under strain', icon: Briefcase, link: '/wisdom/work-pressure' },
   { id: 'self-control', name: 'Self-Control', description: 'Master the impulses that drive you', icon: Hand, link: '/wisdom/self-control' },
   { id: 'grief-loss', name: 'Grief & Loss', description: 'Move through sorrow with grace', icon: CloudRain, link: '/wisdom/grief-loss' },
-  { id: 'spiritual-growth', name: 'Spiritual Growth', description: 'Deepen your inner journey', icon: Sprout, link: '/mindfulness' },
+  { id: 'spiritual-growth', name: 'Spiritual Growth', description: 'Deepen your inner journey', icon: Sprout, link: '/wisdom/spiritual-growth' },
 ];
 
 export interface JourneyCard {

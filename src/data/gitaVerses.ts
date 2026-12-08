@@ -303,6 +303,30 @@ export const gitaVerses: GitaVerse[] = [
     transliteration: 'vāsāṁsi jīrṇāni yathā vihāya navāni gṛihṇāti naro \u2019parāṇi, tathā śharīrāṇi vihāya jīrṇāny anyāni saṁyāti navāni dehī',
     translation: 'As a person puts on new garments, giving up old ones, similarly, the soul accepts new material bodies, giving up the old and useless ones.',
     commentary: 'Krishna offers one of the Gita\u2019s most tender images: the soul changing bodies as a person changes worn-out garments. The person is not the cloth; the person is the one who wears it. This analogy comforts, but it does not erase our loss, for we still miss the presence we loved. It assures us that the one who mattered has not ceased to be; they have simply set down what they could no longer wear.'
+  },
+  {
+    chapter: 4,
+    verse: 34,
+    sanskrit: 'तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया। उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः॥',
+    transliteration: 'tad viddhi praṇipātena paripraśhnena sevayā, upadekṣhyanti te jñānaṁ jñāninas tattva-darśhinaḥ',
+    translation: 'Just try to learn the truth by approaching a spiritual master. Inquire from him submissively and render service unto him. The self-realized soul can impart knowledge unto you because he has seen the truth.',
+    commentary: 'Krishna names the doorway to genuine spiritual knowledge: humility, sincere inquiry and service in the company of the self-realized. Spiritual life has never been meant to be assembled alone; it is passed, carefully and personally, along an unbroken chain of teachers. For a seeker, this verse is both permission and direction: not knowing where to begin is not an obstacle, because the beginning itself is simply to approach and ask.'
+  },
+  {
+    chapter: 4,
+    verse: 39,
+    sanskrit: 'श्रद्धावान्लभते ज्ञानं तत्परः संयतेन्द्रियः। ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति॥',
+    transliteration: 'śhraddhāvāl labhate jñānaṁ tat-paraḥ saṁyatendriyaḥ, jñānaṁ labdhvā parāṁ śhāntim achireṇādhigachchhati',
+    translation: 'A faithful man who is absorbed in transcendental knowledge and who subdues his senses quickly attains the supreme spiritual peace.',
+    commentary: 'Krishna describes how faith matures into realisation: faith devoted to spiritual knowledge, lived by one who has brought the senses under some discipline, soon bears the fruit of supreme peace. Faith here is not blind belief but the open, trusting heart that makes learning possible at all. The combination is practical, belief willing to study, and study willing to practise, and its result is not merely information but peace that arrives without long delay.'
+  },
+  {
+    chapter: 9,
+    verse: 26,
+    sanskrit: 'पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति। तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः॥',
+    transliteration: 'patraṁ puṣhpaṁ phalaṁ toyaṁ yo me bhaktyā prayachchhati, tad ahaṁ bhakty-upahṛitam aśhnāmi prayatātmanaḥ',
+    translation: 'If one offers Me with love and devotion a leaf, a flower, a fruit or water, I will accept it.',
+    commentary: 'Krishna removes every excuse of poverty and inadequacy from spiritual life. He asks for nothing elaborate: a leaf, a fruit, a cup of water, offered with love, is fully accepted by the Lord of all creation. What makes the offering worthy is never its size but the devotion within it. For a beginner, this verse is a pure encouragement: whatever little you have, sincerely given, is enough to begin.'
   }
 ];
 

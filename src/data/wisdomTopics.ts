@@ -1280,6 +1280,138 @@ export const wisdomTopics: Record<string, WisdomTopic> = {
       },
     ],
   },
+  'spiritual-growth': {
+    slug: 'spiritual-growth',
+    title: 'Spiritual Growth',
+    eyebrow: 'Wisdom for Spiritual Growth',
+    headline: 'A quiet longing, and where it can lead',
+    introduction:
+      'Perhaps you have felt it: a pull toward something deeper, a question that will not quite go away, a wish that life meant more than the daily round. Whether you are completely new to spirituality or have been practising Krishna consciousness for years, this journey meets you where you are. It explores the Bhagavad Gita\u2019s teachings on how spiritual life actually grows: through faith, knowledge, practice, association and the slow revival of an eternal relationship. Nothing here promises instant realisation or worldly rewards, and nothing here replaces the guidance of a living spiritual teacher. It is a companion for the road, offered with warmth.',
+    durationLabel: 'About 10 minutes',
+    understanding: {
+      heading: 'Where does spiritual life begin?',
+      paragraphs: [
+        'Spiritual life rarely begins with certainty. More often it begins with a quiet pull: an attraction to a temple melody heard once, a question about who we really are, a hunger for happiness that success and entertainment have not satisfied. If you feel drawn toward spirituality but do not know where to begin, you are in the right place, and in good company. Every serious seeker started exactly there, with a longing they could not fully name.',
+        'The search itself is honest. We want our happiness to last, and we sense, correctly, that much of what we chase does not. We want to understand Krishna and the Bhagavad Gita, not as museum pieces but as living truth. And we quickly discover the practical difficulties: a routine that keeps dissolving, doubts that surface uninvited, distractions that crowd out the few quiet minutes we do find. None of this disqualifies us. It is simply what beginning looks like.',
+        'Then there is the arithmetic of ordinary life. Family, work, studies and responsibilities do not pause while we figure out our inner life, nor should they. The Gita\u2019s vision of spiritual growth does not ask us to abandon them. It asks something both easier and harder: to let the life we already live become the ground on which consciousness grows.',
+        'There is also a subtler milestone on the path. We can read many books, memorize many facts and still remain, in the heart, unchanged. Moving from intellectual understanding to practical realisation, and from accumulating knowledge to developing devotion, is the real crossing. Spiritual life is not an information problem; it is a relationship slowly waking up.',
+        'That is the Gita\u2019s own framing: spiritual growth is the gradual development of spiritual consciousness and the revival of our eternal, loving relationship with Krishna. Not a technique, not a mood, and not a prize of worldly ease, but the reawakening of a bond that already exists. The ultimate goal the Gaudiya tradition names for this awakening is pure love for Krishna, krishna-prema, and every small sincere step, however ordinary, is a step on that road.',
+      ],
+      transition:
+        'Growth in spiritual life is slow, real and possible, and it begins the moment a longing turns toward Krishna.',
+    },
+    scriptureTeachings: [
+      {
+        verseRef: { chapter: 4, verse: 34 },
+        whyItMatters:
+          'Krishna names the doorway to genuine spiritual knowledge: approach the self-realized with humility, inquire from them submissively, and render them service. This is sadhu-sanga and discipleship in a single verse. Spiritual knowledge is not invented alone; it is received, through an unbroken chain of teachers reaching back to Krishna Himself. No book, however good, and no website, however careful, replaces the living guidance of a bona fide spiritual master. But for one who does not know where to begin, this verse is the beginning: approach, ask, and serve.',
+        applyItToday:
+          'Consider one sincere question you carry about spiritual life. Hold onto it. Seeking out a teacher, a community or even an honest conversation where that question can be asked is not a small step; in Krishna\u2019s own words, it is the path itself.',
+      },
+      {
+        verseRef: { chapter: 4, verse: 39 },
+        whyItMatters:
+          'Krishna describes how faith matures: a person of faith, devoted to spiritual knowledge and disciplined in the senses, soon attains supreme peace. Notice the order. Faith comes first, not as blind belief but as the open heart that makes learning possible; knowledge follows, lived rather than merely held; and peace is the fruit. This is a quiet rebuke to both extremes, faith that never studies, and study that never opens the heart. Growth happens when the two walk together.',
+        applyItToday:
+          'Bring one doubt to your study instead of hiding it. Read or listen with the willingness to be shown, and let disciplined practice, however small, keep pace with what you learn.',
+      },
+      {
+        verseRef: { chapter: 9, verse: 26 },
+        whyItMatters:
+          'Krishna asks for astonishingly little: a leaf, a flower, a fruit, a cup of water, offered with love and devotion, He will accept. This is the heartbeat of practical bhakti. The processes of devotion, hearing about Krishna, chanting His holy names, remembering Him, serving Him, honouring what is offered to Him, are open to anyone, anywhere, with whatever they have. Devotional life is never gated by wealth, scholarship or status; it is gated only by love, and love is the one wealth everyone can bring.',
+        applyItToday:
+          'Make one small, tangible offering today: a moment of quiet remembrance, a verse read with attention, a food item offered before eating, an act of service done for Krishna\u2019s sake. The size does not matter; the love does.',
+      },
+      {
+        verseRef: { chapter: 10, verse: 10 },
+        whyItMatters:
+          'Krishna makes a personal promise: to those who worship Him with love, constantly devoted, He gives the understanding by which they can come to Him. Spiritual realisation is not merely produced by our effort; it is granted by His grace. The devotee who serves with love finds that comprehension follows, that the scriptures open, that the path clarifies. This is why devotion grows deeper than knowledge: it invites a response from the One to be known.',
+        applyItToday:
+          'Before reading or practising, take one moment to speak to Krishna simply, asking to understand. Study offered in relationship becomes different from study performed alone.',
+      },
+      {
+        verseRef: { chapter: 18, verse: 65 },
+        whyItMatters:
+          'Near the Gita\u2019s close, Krishna distils everything: always think of Me, become My devotee, worship Me, offer your homage to Me, and you will come to Me. Remembrance, devotion and surrender, not as a single dramatic act but as the texture of a daily life, this is how ordinary days become a spiritual journey. The final instruction, to abandon all other shelters and take complete refuge in Him, is the perfection of that journey, its goal and its fulfilment: pure love for Krishna, revived.',
+        applyItToday:
+          'Choose one thread of remembrance to weave through your ordinary day: His name while walking, a quiet prayer between tasks, your work offered before you begin. Let the day itself become the practice.',
+      },
+    ],
+    reflections: [
+      {
+        id: 'r1',
+        question: 'What is drawing me towards spiritual life?',
+      },
+      {
+        id: 'r2',
+        question: 'What do I currently understand about my relationship with Krishna?',
+      },
+      {
+        id: 'r3',
+        question: 'Am I making time for spiritual learning and practice?',
+      },
+      {
+        id: 'r4',
+        question: 'Which distractions are preventing me from developing spiritually?',
+      },
+      {
+        id: 'r5',
+        question: 'What does devotional service mean to me?',
+      },
+      {
+        id: 'r6',
+        question: 'How could I bring greater spiritual consciousness into my everyday responsibilities?',
+      },
+      {
+        id: 'r7',
+        question: 'What small devotional commitment could I begin today?',
+      },
+      {
+        id: 'r8',
+        question: 'How can I seek authentic spiritual guidance and association?',
+      },
+    ],
+    practice: {
+      heading: 'Begin your daily spiritual journey',
+      intro:
+        'A simple, optional fifteen-minute routine for beginners, offered as a starting point, not a replacement for traditional devotional practices or the guidance of a bona fide spiritual master. Use it as long as it serves you, and let consistency matter more than perfection.',
+      steps: [
+        { number: 1, text: 'Spiritual intention (2 minutes): Begin by remembering Krishna and setting a sincere intention for your spiritual growth.' },
+        { number: 2, text: 'Hearing and reading (5 minutes): Read a Bhagavad Gita verse together with its verified translation or commentary.' },
+        { number: 3, text: 'Chanting (5 minutes): Chant Krishna\u2019s holy names attentively, in the tradition you have received, letting the sound draw the mind toward Him.' },
+        { number: 4, text: 'Reflection and service (3 minutes): Reflect on the teaching and identify one everyday activity you can offer to Krishna.' },
+      ],
+      intention: 'Let one small practice, kept faithfully, become the daily meeting place between my heart and Krishna.',
+      durationSeconds: 900,
+    },
+    relatedContent: [
+      {
+        label: 'Read the related Bhagavad Gita verses',
+        description: 'Browse all available verses with Sanskrit, translation, and commentary.',
+        link: '/mindfulness',
+      },
+      {
+        label: 'Begin with Step In',
+        description: 'Gentle answers for beginner questions: Who am I? Who is Krishna? What is bhakti?',
+        link: '/stepin',
+      },
+      {
+        label: 'Explore the Meditation page',
+        description: 'Guided meditation sessions to bring steadiness and inner peace.',
+        link: '/meditation',
+      },
+      {
+        label: 'Your spiritual journey continues',
+        description: 'Keep reading scripture, learning, and practising devotion, one verse and one day at a time.',
+        link: '/mindfulness',
+      },
+      {
+        label: 'Back to all LifeManual journeys',
+        description: 'Return to the homepage and explore other life situations.',
+        link: '/#what-are-you-facing',
+      },
+    ],
+  },
 };
 
 export const getTopic = (slug: string): WisdomTopic | undefined => wisdomTopics[slug];
