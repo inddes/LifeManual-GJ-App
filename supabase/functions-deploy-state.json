@@ -3,7 +3,7 @@
   "functions": {
     "ai-chat": {
       "hasChanged": false,
-      "hash": "742ed0aa1058f39db6fb1a32ef4f84ccf6dfd9feae2dd67eb1018fe383a4948a"
+      "hash": "6e69c560535b3ebe4bb45d5cd19d03675dace81d588af5503fcddbfb9f0e02dc"
     },
     "fetch-bg-verse": {
       "hasChanged": false,
@@ -11,11 +11,11 @@
     },
     "realtime-session": {
       "hasChanged": false,
-      "hash": "873e1127dfd62c8ffa4af483473348a6398123874b10e69fd5949e78f4a7214d"
+      "hash": "0fce6fa3193438db3473302968ca616ae3660cbdf063a24250c573d29653d599"
     },
     "vapi-chat": {
       "hasChanged": false,
-      "hash": "189e7dbe021407e768bb2df59d7288a6ee11299deeb15af90a01a9fccedf77ec"
+      "hash": "230c1db7dbbd4ab650ce6d0d46dc3e3f0e6d5594550f2b40ba8c0308a984b3e7"
     }
   }
 }

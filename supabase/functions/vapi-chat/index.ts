@@ -53,6 +53,48 @@ function classifyUpstreamStatus(status: number): string {
   return "unknown";
 }
 
+// PHASE 1 SECURITY LOCKDOWN: chat is restricted to administrators only.
+// The allowlist lives in the AI_ADMIN_EMAILS edge function secret as a
+// comma-separated list of emails. When the secret is missing or empty, every
+// request is rejected (fail closed). To re-open public chat in a later phase,
+// remove this check and the isAdminRequest helper.
+async function isAdminRequest(
+  req: Request,
+  supabaseUrl: string | undefined,
+  anonKey: string | undefined
+): Promise<boolean> {
+  if (!supabaseUrl || !anonKey) return false;
+
+  const authHeader = req.headers.get("Authorization") ?? "";
+  const token = authHeader.startsWith("Bearer ") ? authHeader.slice(7).trim() : "";
+  if (!token) return false;
+
+  const allowRaw = Deno.env.get("AI_ADMIN_EMAILS") ?? "";
+  const allowlist = allowRaw
+    .split(",")
+    .map((entry) => entry.trim().toLowerCase())
+    .filter(Boolean);
+  if (allowlist.length === 0) return false;
+
+  try {
+    const resp = await fetch(`${supabaseUrl}/auth/v1/user`, {
+      headers: {
+        apikey: anonKey,
+        Authorization: `Bearer ${token}`,
+      },
+    });
+    if (!resp.ok) return false;
+
+    const user = (await resp.json()) as { email?: unknown } | null;
+    const email = typeof user?.email === "string" ? user.email.toLowerCase() : "";
+    if (!email) return false;
+
+    return allowlist.includes(email);
+  } catch {
+    return false;
+  }
+}
+
 function safeErrorDetail(raw: unknown): string {
   if (typeof raw !== "string") return "";
   const lower = raw.toLowerCase();
@@ -94,6 +136,16 @@ Deno.serve(async (req: Request) => {
     const assistantId = Deno.env.get("VITE_VAPI_ASSISTANT_ID");
     const supabaseUrl = Deno.env.get("SUPABASE_URL");
     const serviceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
+
+    // PHASE 1 SECURITY LOCKDOWN: reject non-administrators before any
+    // billable upstream call or rate-limit bookkeeping.
+    const isAdmin = await isAdminRequest(req, supabaseUrl, Deno.env.get("SUPABASE_ANON_KEY"));
+    if (!isAdmin) {
+      return jsonResponse(
+        { error: "The chat service is temporarily available to administrators only." },
+        403
+      );
+    }
 
     if (!vapiKey || !assistantId) {
       return jsonResponse({ error: "The chat service is not configured." }, 503);

@@ -57,7 +57,7 @@ export function useVapiChat() {
       try {
         const response = await fetch(getVapiChatEndpoint(), {
           method: 'POST',
-          headers: getAuthHeaders(),
+          headers: await getAuthHeaders(),
           body: JSON.stringify({
             input: trimmed,
             previousChatId: chatIdRef.current,

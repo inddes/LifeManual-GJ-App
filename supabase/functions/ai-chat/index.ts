@@ -26,6 +26,19 @@ Deno.serve(async (req: Request) => {
     return new Response(null, { status: 200, headers: corsHeaders });
   }
 
+  // PHASE 1 SECURITY LOCKDOWN: this legacy OpenAI service is disabled.
+  // To re-enable, delete this early-return block (everything between
+  // "SECURITY LOCKDOWN" and "END SECURITY LOCKDOWN"). No other code was changed.
+  if (Deno.env.get("AI_LEGACY_SERVICES_DISABLED") !== "false") {
+    return new Response(
+      JSON.stringify({
+        error: "This service is temporarily unavailable. Please try again later.",
+      }),
+      { status: 503, headers: { ...corsHeaders, "Content-Type": "application/json" } }
+    );
+  }
+  // END SECURITY LOCKDOWN
+
   if (req.method !== "POST") {
     return new Response(
       JSON.stringify({ error: "Method not allowed" }),
