@@ -3,24 +3,25 @@
 ## Product intent & audience
 
 - LifeManual: a spiritual guidance web app offering structured "journeys" applying Bhagavad Gita teachings to everyday life challenges.
-- Audience: people seeking practical spiritual wisdom for real-world problems (anxiety, anger, fear, purpose, loneliness, work pressure, etc.).
+- Audience: people seeking practical spiritual wisdom for real-world problems (anxiety, anger, fear, purpose, loneliness, grief, etc.).
 - Journeys follow a consistent five-stage structure: Understand → Wisdom → Reflect → Practice → Go Deeper.
-- Ten journeys, all implemented at `/wisdom/[slug]`: Anxiety, Overthinking, Anger, Fear, Relationships, Failure, Purpose, Loneliness, Work & Pressure, **Self-Control (newly requested, in progress via the shared topic-entry pattern)**.
-- Self-Control targets struggles with mind/sense control, digital distraction, procrastination, impulsivity, attachment to enjoyment, and inconsistent spiritual routine; frames self-control as positively engaging the mind and senses in Krishna's service, not willpower or suppression.
+- Ten journeys implemented at `/wisdom/[slug]` (Anxiety, Overthinking, Anger, Fear, Relationships, Failure, Purpose, Loneliness, Work & Pressure, Self-Control). **Grief & Loss** is the next journey (at `/wisdom/grief-loss`), planned and awaiting build.
+- Grief & Loss framing: compassionate, non-judgmental; grieving is not spiritual failure; never rush acceptance, never suggest suppressing emotions, never speculate about a deceased person's karma/destination, and never use soul teachings to dismiss grief.
 
 ## Brand personality & voice
 
 - Warm, empathetic, non-judgmental; accessible to readers new to the Gita.
-- Gaudiya Vaishnava foundation per Srila Prabhupada's presentation; never reduce scripture to generic self-help, productivity, or habit-hacking advice (Karma Yoga ≠ productivity technique; self-control ≠ suppression or self-punishment).
-- Clearly distinguish original scripture from LifeManual's explanations and applications; explain Sanskrit terms in beginner-friendly language.
-- Self-Control voice: the mind can be friend or enemy (6.5–6); attachment fades via a higher taste (2.59), not bare restraint; desire follows a contemplation → attachment → anger → loss-of-discrimination ladder (2.62–63); no promises of instant removal of compulsive behaviours or addictions; progress over perfection.
+- Gaudiya Vaishnava foundation per Srila Prabhupada's presentation; never reduce scripture to generic self-help.
+- Clearly distinguish original scripture from LifeManual explanations; explain Sanskrit terms in beginner-friendly language.
+- Grief voice: the Gita opens with genuine human suffering (Arjuna's distress); impermanence teachings never dismiss the pain of separation; practices reference chanting without quoting unverified mantra text; no promises of healing timelines.
 
 ## Visual design & UX direction
 
 - Warm ivory, brown, gold palette; match completed journeys' typography, spacing, layout, responsive behavior.
 - Homepage tiles link to journeys at `/wisdom/[slug]`.
 - Verses display inline with the existing full-verse overlay ("Read Full Verse" panel with close control) — no duplicate readers or new popups; panels auto-scroll into view.
-- Reflection: one question at a time, "Question N of N" counter, progress dots, Previous/Next buttons, gentle placeholders; signed-in users save to journal, signed-out visitors get a friendly sign-in hint; accessible section label for screen readers.
+- Reflection: one question at a time, counter, progress dots, Previous/Next buttons, gentle placeholders; signed-in users save to journal, signed-out visitors get a sign-in hint; accessible section label.
+- Grief reflections framed as invitations, all optional — never presume readiness to revisit painful memories.
 - Avoid unnecessary animations, excessive cards, intrusive sign-up prompts; clear back-to-home navigation.
 - Footer disclaimer was previously removed and must not be reintroduced.
 - Icons from `lucide-react`; JSX + Tailwind; React hooks. No extra UI packages (per `.bolt/prompt` instructions).
@@ -29,19 +30,20 @@
 
 - Shared `WisdomJourneyPage` renders any topic via slug lookup from `wisdomTopics.ts` — new journeys need only data entries (hyphenated slugs need quoted keys).
 - Data files: `src/data/gitaVerses.ts`, `src/data/wisdomTopics.ts`, `src/data/homepageData.ts`.
-- Self-Control plan: teaching outline of five points mapped to the user's four ideas — 6.5 (mind as friend/enemy), 2.62 + 2.63 (cycle of desire, both added for the complete ladder), 2.59 (higher taste), 6.35 (practice & detachment, already present), 6.17 (regulated habits, already present). Verses 2.58, 3.42, 6.26 deliberately omitted to avoid overcrowding. New verses 6.5, 2.59, 2.62, 2.63 must be verified against asitis.com / Bhagavad-gita As It Is before inclusion; fallback to already-present verses if unverifiable.
-- Homepage Self-Control tile currently still points to the scripture reader and must be repointed to `/wisdom/self-control` in `homepageData.ts`.
-- gitaVerses.ts holds 30 verses as of the Work & Pressure journey; Self-Control adds 4 more (6.5, 2.59, 2.62, 2.63) if verified.
-- Purpose journey used verses 2.13, 2.20, 15.7, 3.30, 18.46, 18.65, 18.66; Work & Pressure used 2.47, 2.48, 3.30, 6.17.
-- Go Deeper links use existing routes only: `/mindfulness`, `/stepin`, `/meditation`, all-journeys listing (`/#what-are-you-facing`) — no dedicated resources exist for maha-mantra, three modes, or topic-specific mind/senses material, so no such links may be fabricated.
-- Never invent Sanskrit, translations, quotations, or verse references — use only verified content; practices may reference chanting Krishna's name without quoting unverified mantra text.
+- Grief & Loss plan (user-approved): add three verified verses — 1.29 (Arjuna's physical distress), 2.11 (Krishna begins teaching), 2.22 (worn garments analogy); reuse already-present 2.13, 2.14, 2.20, 5.29, 15.7. Verses 1.28, 1.30, 2.27 deliberately omitted to avoid overcrowding.
+- Five teachings mapped to the four requested ideas: Arjuna's grief (1.29), Krishna's response (2.11), eternal soul (2.20 with 2.13/2.22), impermanence without dismissal (2.14), spiritual shelter via remembrance and association (5.29 + 15.7).
+- Homepage Grief & Loss tile currently points to the scripture reader; must be repointed to `/wisdom/grief-loss` in `homepageData.ts`.
+- Reflect section uses the user's seven questions verbatim, in order. Practice is "Finding spiritual shelter in times of loss" with the user's seven steps, softened with "if you feel ready"; maha-mantra referenced only as an option without quoting text (consistent with Loneliness journey).
+- gitaVerses.ts held 34 verses after Self-Control; Grief & Loss adds 3 more (all verified during planning).
+- Verse usage history: Purpose — 2.13, 2.20, 15.7, 3.30, 18.46, 18.65, 18.66; Work & Pressure — 2.47, 2.48, 3.30, 6.17.
+- Go Deeper links use existing routes only: `/mindfulness`, `/stepin`, `/meditation`, all-journeys listing (`/#what-are-you-facing`). No pages exist for Arjuna's dilemma, atma, reincarnation, maha-mantra, three modes, or topic-specific material — no such links may be fabricated.
+- Never invent Sanskrit, translations, quotations, or verse references — use only verified content; all verse texts verified against asitis.com / Bhagavad-gita As It Is.
 - Do not modify completed journeys, authentication, Supabase config, env vars, shared footer, or unrelated routes.
 - Pre-existing TypeScript errors in ChatWidget (CDN import), Contact, and SoulRejuvenation (unused imports) are known and left as-is; build must otherwise pass.
-- All 37 existing verse references across nine journeys resolve; production build passes.
 
 ## Open questions & assumptions
 
-- Self-Control journey: implementation pending — files changed, verification of the four new verses, and tests not yet performed.
-- Browser testing not performed in prior sessions; live-site verification pending for prior journeys (tiles, verse overlays, reflection dots, mobile/desktop layouts) and will apply to Self-Control likewise.
+- Grief & Loss: implementation pending — data entry, tile repoint, verse overlay checks, and build not yet performed.
+- Browser testing not performed in prior sessions; live-site verification pending for all journeys (tiles, verse overlays, reflection dots, mobile/desktop layouts).
 - Verse selections for Wisdom sections are flexible ("most relevant rather than overcrowding").
 - All verse translations assumed consistent with existing project sources.
