@@ -1147,6 +1147,139 @@ export const wisdomTopics: Record<string, WisdomTopic> = {
       },
     ],
   },
+  'grief-loss': {
+    slug: 'grief-loss',
+    title: 'Grief & Loss',
+    eyebrow: 'Wisdom for Grief & Loss',
+    headline: 'When loss breaks the heart open',
+    introduction:
+      'Losing someone we love, or something that held our life together, is one of the deepest experiences a human being can pass through. This journey is written with great tenderness for anyone carrying such a loss: the death of a loved one, the ending of a meaningful relationship, or the quiet loss of identity, security or belonging. Nothing here asks you to hurry, to be strong, or to hide your tears. The Bhagavad Gita itself begins with a man weeping, and its wisdom unfolds from there. It is not a substitute for professional bereavement or mental health support, which is always worthwhile; it is a companion for the heart, offered gently.',
+    durationLabel: 'About 10 minutes',
+    understanding: {
+      heading: 'A darkness no one is ready for',
+      paragraphs: [
+        'Grief arrives in many forms. There is the loss of a loved one, the empty chair, the unanswered message, the name we almost say aloud. There is the ending of a meaningful relationship, where someone still alive and well is suddenly no longer part of our days. And there are quieter losses: of a role that gave us our identity, of security we thought was settled, of a belonging that made the world feel like home. All of them deserve to be taken seriously.',
+        'When the Bhagavad Gita opens, its great hero is in exactly such a darkness. Arjuna, the mightiest of warriors, stands on a battlefield surrounded by the people he loves, and he collapses: his body trembles, his mouth goes dry, and his famous bow slips from his hand. The Gita does not begin with answers. It begins with tears. That is where the most important spiritual conversation in history starts, which tells us something: grief and spiritual life are not strangers.',
+        'Unexpected change is difficult to accept because it rewrites a story we believed was settled. And beneath grief often lives fear, the fear of separation, of our own mortality, of loving what cannot be kept. These fears are honest, and facing them is not weakness. Even Arjuna, who had Krishna himself beside him, was not spared the overwhelming weight of the moment.',
+        'In times of loss we search for meaning, sometimes desperately. It can feel as though we ought to be coping better, grieving faster, or faith should have made us steadier than we are. It did not. Experiencing grief is not a failure of spiritual understanding or devotion. Arjuna was a devoted soul, and still he shook. The feeling is human, not a verdict on the heart.',
+        'Krishna did not tell Arjuna to suppress his tears or to hurry toward acceptance. He listened, and then, gradually, He revealed a larger truth: that the person we mourn is deeper than the body we can no longer see, that all things in this world pass through change, and that a loving presence remains with us through every separation. The Gita does not rush anyone. It offers shelter, and lets the heart arrive there in its own time.',
+      ],
+      transition:
+        'The Gita begins with grief and does not scold it. It stays beside the grieving heart, and speaks, gently, of what has never died.',
+    },
+    scriptureTeachings: [
+      {
+        verseRef: { chapter: 1, verse: 29 },
+        whyItMatters:
+          'This is Arjuna in the grip of loss: his whole body trembling, his hair standing on end, his bow slipping from his hand, his skin burning. The Gita\u2019s first chapter is a portrait of genuine human suffering, described physically and without embarrassment. Scripture begins here on purpose. If the greatest of warriors could be brought to his knees by grief, and remain worthy of love and respect, then our own collapse in loss is not shameful. It is the beginning of the deepest teaching.',
+        applyItToday:
+          'If you are grieving, know that the Gita gives your tears a dignified place: its own story starts with them. Allow your body to feel what it feels, without judging yourself for trembling.',
+      },
+      {
+        verseRef: { chapter: 2, verse: 11 },
+        whyItMatters:
+          'Krishna\u2019s response to Arjuna\u2019s grief is the first spoken teaching of the Bhagavad Gita. He does not begin by scolding Arjuna for weeping; He begins by widening the frame, mourning for what is not truly lost. The wise, He says, lament neither for the living nor the dead. This is not a command to stop grieving; it is the first step of a patient education that unfolds over many chapters. Krishna teaches gradually, walking with Arjuna through his sorrow rather than pulling him out of it by force.',
+        applyItToday:
+          'Let your grief and your seeking exist together. You do not need to have resolved your sorrow before you are permitted to learn, pray, or ask deep questions. Teachings can meet us exactly where we are.',
+      },
+      {
+        verseRef: { chapter: 2, verse: 20 },
+        whyItMatters:
+          'Krishna reveals the soul\u2019s nature: it is never born and never dies, unborn, eternal, ever-existing and primeval; it is not slain when the body is slain. For a grieving heart this is the ground on which everything else rests: the person we loved is not gone into nothingness. The essence of who they were, the spark that smiled, loved and knew us, has not ceased to exist. The body we buried or bid farewell was never the whole of them.',
+        applyItToday:
+          'When memories come, you might quietly remember that the person you cherish is more than the body you miss. This does not end the missing, but it can change despair into a quieter, deeper hope.',
+      },
+      {
+        verseRef: { chapter: 2, verse: 22 },
+        whyItMatters:
+          'Krishna offers one of His most tender analogies: as a person discards worn-out garments and puts on new ones, so the soul accepts new bodies, giving up the old. The garment is not the person; the wearer is. This teaching comforts, but it must be held gently: it does not mean the loss is unreal, or that we should not mourn the presence we can no longer embrace. We are mourning someone, not something, and missing them is love that has nowhere to go. What the analogy assures us of is this: they have not ceased to be.',
+        applyItToday:
+          'You might hold both truths at once: the soul you love is eternal, and your grief is real. Neither cancels the other. Love for someone you cannot see is still love, and still counts.',
+      },
+      {
+        verseRef: { chapter: 2, verse: 14 },
+        whyItMatters:
+          'Krishna teaches that happiness and distress come and go like winter and summer seasons: they arise from the contact of the senses with the world, they are temporary, and they must be tolerated without being disturbed. In grief, this teaching must be spoken softly. It does not say the pain is not real, and it does not say hurry. It says only that the searing cold of this season will not be permanent, even though it may last a long time. Nothing in this material world stays fixed, not even anguish.',
+        applyItToday:
+          'If today is unbearable, try remembering that you are in a season, not a permanent state. Seasons do not demand that we enjoy them; only that we endure them until they change.',
+      },
+      {
+        verseRef: { chapter: 5, verse: 29 },
+        whyItMatters:
+          'Krishna describes Himself as the suhrit, the well-wishing friend and benefactor of all living beings. For the grieving, this is a shelter to lean on: the Lord\u2019s goodwill toward us and toward those we have lost is constant, personal and unwavering. Alongside this, the Gita elsewhere reminds us that every living being is His eternal fragment, eternally related to Him. Whoever we have lost belongs to Him, and was never separate from His care.',
+        applyItToday:
+          'In a quiet moment, you might place the person you have lost, in your heart, into Krishna\u2019s hands. Remembering that they rest in the care of the friend who wishes everyone well can bring a peace that mourning alone cannot.',
+      },
+    ],
+    reflections: [
+      {
+        id: 'r1',
+        question: 'What do I miss most about the person or experience I have lost?',
+      },
+      {
+        id: 'r2',
+        question: 'Which memories do I continue to cherish?',
+      },
+      {
+        id: 'r3',
+        question: 'What has this experience taught me about the temporary nature of life?',
+      },
+      {
+        id: 'r4',
+        question: 'How does the Bhagavad Gita\u2019s teaching about the eternal soul influence my understanding of loss?',
+      },
+      {
+        id: 'r5',
+        question: 'Is there someone with whom I feel comfortable sharing my feelings?',
+      },
+      {
+        id: 'r6',
+        question: 'How could I honour a loved one\u2019s memory through kindness, prayer or service?',
+      },
+      {
+        id: 'r7',
+        question: 'How might remembering Krishna offer spiritual comfort during difficult moments?',
+      },
+    ],
+    practice: {
+      heading: 'Finding spiritual shelter in times of loss',
+      intro:
+        'A gentle practice, offered as an invitation and not a requirement. Take only what feels bearable today; leave what does not. Nothing here promises to remove grief or to heal on a schedule. Grief moves at its own pace, and spiritual shelter is meant to hold us while it does.',
+      steps: [
+        { number: 1, text: 'Find a quiet and comfortable place, if you feel ready.' },
+        { number: 2, text: 'Allow yourself to acknowledge your feelings without judgement.' },
+        { number: 3, text: 'Read or listen to a relevant Bhagavad Gita verse about the eternal soul.' },
+        { number: 4, text: 'Spend a few moments remembering Krishna, offering a personal prayer, or chanting His names in the way that feels natural to you.' },
+        { number: 5, text: 'Consider one meaningful act of kindness or devotional service in remembrance of someone you have lost.' },
+        { number: 6, text: 'Reach out to a trusted friend, family member or spiritual community if you would appreciate companionship.' },
+        { number: 7, text: 'Give yourself time and patience as you navigate the experience of loss.' },
+      ],
+      intention: 'May I find shelter in the friend who never leaves, and may the one I miss be held in His care.',
+      durationSeconds: 120,
+    },
+    relatedContent: [
+      {
+        label: 'Read the related Bhagavad Gita verses',
+        description: 'Browse all available verses with Sanskrit, translation, and commentary.',
+        link: '/mindfulness',
+      },
+      {
+        label: 'Begin with Step In',
+        description: 'Gentle answers for beginner questions: Who am I? Who is Krishna? What is bhakti?',
+        link: '/stepin',
+      },
+      {
+        label: 'Explore the Meditation page',
+        description: 'Guided meditation sessions to bring steadiness and inner peace.',
+        link: '/meditation',
+      },
+      {
+        label: 'Back to all LifeManual journeys',
+        description: 'Return to the homepage and explore other life situations.',
+        link: '/#what-are-you-facing',
+      },
+    ],
+  },
 };
 
 export const getTopic = (slug: string): WisdomTopic | undefined => wisdomTopics[slug];

@@ -279,6 +279,30 @@ export const gitaVerses: GitaVerse[] = [
     transliteration: 'krodhād bhavati sammohaḥ sammohāt smṛiti-vibhramaḥ, smṛiti-bhraṁśhād buddhi-nāśho buddhi-nāśhāt praṇaśhyati',
     translation: 'From anger, complete delusion arises, and from delusion bewilderment of memory. When memory is bewildered, intelligence is lost, and when intelligence is lost, one falls down again into the material pool.',
     commentary: 'Continuing the ladder of descent, Krishna shows how anger clouds judgement, delusion confuses memory of who we are and what we value, and lost intelligence leaves us acting against our own good. Impulsive decisions are rarely a single failure of will; they are the last step of a sequence that began much earlier, and can be interrupted much earlier.'
+  },
+  {
+    chapter: 1,
+    verse: 29,
+    sanskrit: 'सीदन्ति मम गात्राणि मुखं च परिशुष्यति। वेपथुः च शरीरे मे रोमहर्षः च जायते॥',
+    transliteration: 'sīdanti mama gātrāṇi mukhaṁ cha pariśhuṣhyati, vepathuśh cha śharīre me roma-harṣhaśh cha jāyate',
+    translation: 'My whole body is trembling, and my hair is standing on end. My bow Gāṇḍīva is slipping from my hand, and my skin is burning.',
+    commentary: 'The Bhagavad Gita begins not with philosophy but with a human being in distress. Arjuna, the greatest of warriors, trembles, his mouth is dry, and his bow falls from his hand. Scripture does not hide this. It records grief in the body, honestly and without shame, showing from its first pages that profound spiritual teaching can begin in a moment of complete human collapse.'
+  },
+  {
+    chapter: 2,
+    verse: 11,
+    sanskrit: 'श्रीभगवानुवाच असोच्यानन्वसोचस्त्वं प्रज्ञावादांश्च भाषसे। गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः॥',
+    transliteration: 'śhrī-bhagavān uvācha, asochyān anvasochas tvaṁ prajñā-vādāṁśh cha bhāṣase, gatāsūn agatāsūṁśh cha nānuśhochanti paṇḍitāḥ',
+    translation: 'The Blessed Lord said: While speaking learned words, you are mourning for what is not worthy of grief. Those who are wise lament neither for the living nor the dead.',
+    commentary: 'Krishna responds to Arjuna\u2019s collapse not with rebuke but with teaching, the first words of the Gita\u2019s wisdom. Gently, He begins to widen the frame: the wise understand something about the living and the dead that sorrow has hidden from Arjuna. The conversation that follows does not dismiss his tears; it honors them by revealing what lies beyond them.'
+  },
+  {
+    chapter: 2,
+    verse: 22,
+    sanskrit: 'वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि। तथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही॥',
+    transliteration: 'vāsāṁsi jīrṇāni yathā vihāya navāni gṛihṇāti naro \u2019parāṇi, tathā śharīrāṇi vihāya jīrṇāny anyāni saṁyāti navāni dehī',
+    translation: 'As a person puts on new garments, giving up old ones, similarly, the soul accepts new material bodies, giving up the old and useless ones.',
+    commentary: 'Krishna offers one of the Gita\u2019s most tender images: the soul changing bodies as a person changes worn-out garments. The person is not the cloth; the person is the one who wears it. This analogy comforts, but it does not erase our loss, for we still miss the presence we loved. It assures us that the one who mattered has not ceased to be; they have simply set down what they could no longer wear.'
   }
 ];
 
